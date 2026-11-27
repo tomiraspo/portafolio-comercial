@@ -6,32 +6,44 @@ export const Navbar: React.FC = () => {
 
   return (
     <header className="border-b border-neutral-200 bg-white">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
-        <a href="#" className="text-base font-medium tracking-tight text-neutral-900">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3.5 sm:px-6 sm:py-5">
+        <a
+          href="#"
+          className="shrink-0 whitespace-nowrap text-sm font-medium tracking-tight text-neutral-900 sm:text-base"
+        >
           Tomás Raspo
         </a>
 
-        <div className="flex items-center gap-7">
-          <nav className="flex items-center gap-7 text-sm text-neutral-600">
-            <a href="#proyectos" className="hover:text-neutral-950 transition-colors">
+        <div className="flex min-w-0 items-center gap-2.5 sm:gap-7">
+          <nav className="flex items-center gap-2.5 text-xs text-neutral-600 sm:gap-7 sm:text-sm">
+            <a
+              href="#proyectos"
+              className="whitespace-nowrap hover:text-neutral-950 transition-colors"
+            >
               {t.nav.projects}
             </a>
-            <a href="#servicios" className="hover:text-neutral-950 transition-colors">
+            <a
+              href="#servicios"
+              className="whitespace-nowrap hover:text-neutral-950 transition-colors"
+            >
               {t.nav.services}
             </a>
-            <a href="#contacto" className="hover:text-neutral-950 transition-colors">
+            <a
+              href="#contacto"
+              className="whitespace-nowrap hover:text-neutral-950 transition-colors"
+            >
               {t.nav.contact}
             </a>
           </nav>
 
-          <div className="flex items-center gap-1.5 border-l border-neutral-200 pl-5 text-xs">
+          <div className="flex shrink-0 items-center gap-1 border-l border-neutral-200 pl-2.5 text-xs sm:gap-1.5 sm:pl-5">
             <button
               type="button"
               onClick={() => setLang('es')}
               className={
                 lang === 'es'
-                  ? 'font-medium text-neutral-950 underline underline-offset-4'
-                  : 'text-neutral-400 hover:text-neutral-700'
+                  ? 'whitespace-nowrap font-medium text-neutral-950 underline underline-offset-4'
+                  : 'whitespace-nowrap text-neutral-400 hover:text-neutral-700'
               }
             >
               ES
@@ -42,8 +54,8 @@ export const Navbar: React.FC = () => {
               onClick={() => setLang('en')}
               className={
                 lang === 'en'
-                  ? 'font-medium text-neutral-950 underline underline-offset-4'
-                  : 'text-neutral-400 hover:text-neutral-700'
+                  ? 'whitespace-nowrap font-medium text-neutral-950 underline underline-offset-4'
+                  : 'whitespace-nowrap text-neutral-400 hover:text-neutral-700'
               }
             >
               EN
