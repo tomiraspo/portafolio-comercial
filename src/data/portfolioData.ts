@@ -43,7 +43,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     impact: 'Lectura clara y fluida con estructura moderna lista para escalar contenido.',
     impactEn: 'Clean, fast reading flow with a modern structure built to scale content.',
     stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
-    imageUrl: '/screenshots/frontend.png',
+    imageUrl: '/screenshots/Mochila.png',
     liveUrl: 'https://mochila-y-codigo.vercel.app/',
   },
   {
