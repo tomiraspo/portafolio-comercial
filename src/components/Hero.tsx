@@ -7,12 +7,12 @@ export const Hero: React.FC = () => {
 
   return (
     <section className="mx-auto max-w-6xl px-6 pt-20 pb-16 sm:pt-28 sm:pb-24">
-      <div className="max-w-2xl">
+      <div className="max-w-3xl">
         <p className="text-sm text-neutral-500">
           {t.hero.eyebrow}
         </p>
 
-        <h1 className="mt-4 text-3xl font-normal tracking-tight text-neutral-950 sm:text-5xl leading-[1.15]">
+        <h1 className="mt-4 text-3xl font-normal tracking-tight text-neutral-950 sm:text-6xl leading-[1.15]">
           {t.hero.title}
         </h1>
 

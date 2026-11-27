@@ -20,7 +20,7 @@ function ProjectCard({ project, index, isEn, t }: ProjectCardProps) {
 
   return (
     <article className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
-      <div className="lg:col-span-7 min-w-0">
+      <div className="lg:col-span-8 min-w-0">
         <div className="overflow-hidden rounded-xl border border-neutral-200 bg-neutral-50">
           <div className="flex items-center gap-1.5 border-b border-neutral-200 bg-white px-4 py-2.5">
             <span className="h-2.5 w-2.5 rounded-full bg-neutral-200" />
@@ -66,7 +66,7 @@ function ProjectCard({ project, index, isEn, t }: ProjectCardProps) {
         </div>
       </div>
 
-      <div className="lg:col-span-5 lg:pl-4 min-w-0">
+      <div className="lg:col-span-4 lg:pl-4 min-w-0">
         <span className="text-xs text-neutral-400">
           0{index + 1} · {category}
         </span>
