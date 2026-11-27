@@ -14,7 +14,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     impactEn: 'Direct bookings with zero third-party commissions and instant room availability.',
     stack: ['React', 'TypeScript', 'Python', 'Tailwind CSS'],
     imageUrl: '/screenshots/frontend.png',
-    liveUrl: 'https://tu-demo-hotel.vercel.app',
+    liveUrl: 'https://hotel-reserva-mvp.vercel.app/',
   },
   {
     id: 'clinic-appointments-system',
@@ -29,7 +29,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     impactEn: 'Fewer scheduling bottlenecks and a clear calendar in one place.',
     stack: ['.NET', 'Blazor', 'SQL Server', 'Docker'],
     imageUrl: '/screenshots/turnos.png',
-    liveUrl: 'https://tu-demo-turnos.vercel.app',
+    liveUrl: 'https://161-35-93-46.sslip.io/Identity/Account/Login',
   },
   {
     id: 'direct-storefront-checkout',
