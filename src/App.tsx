@@ -19,7 +19,7 @@ export function App() {
           <Contact />
         </main>
         <footer className="border-t border-neutral-200 py-8 text-xs text-neutral-500">
-          <div className="mx-auto flex max-w-5xl items-center justify-between px-6">
+          <div className="mx-auto flex max-w-6xl items-center justify-between px-6">
             <span>Tomás Raspo</span>
             <span>© {new Date().getFullYear()}</span>
           </div>

@@ -6,7 +6,7 @@ export const WhyMe: React.FC = () => {
 
   return (
     <section className="border-t border-neutral-200 py-20 sm:py-24">
-      <div className="mx-auto max-w-5xl px-6">
+      <div className="mx-auto max-w-6xl px-6">
         <div className="flex items-baseline justify-between mb-12">
           <h2 className="text-2xl font-normal tracking-tight text-neutral-950 sm:text-3xl">
             {t.whyMe.heading}

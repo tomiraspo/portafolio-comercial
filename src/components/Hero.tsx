@@ -6,7 +6,7 @@ export const Hero: React.FC = () => {
   const { t } = useLanguage();
 
   return (
-    <section className="mx-auto max-w-5xl px-6 pt-20 pb-16 sm:pt-28 sm:pb-24">
+    <section className="mx-auto max-w-6xl px-6 pt-20 pb-16 sm:pt-28 sm:pb-24">
       <div className="max-w-2xl">
         <p className="text-sm text-neutral-500">
           {t.hero.eyebrow}
