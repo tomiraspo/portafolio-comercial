@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Principal — Catálogo de Pisco</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f4f5f7;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #e5e7eb;
+      padding: 1rem 1.5rem;
+    }
+    nav {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    nav a {
+      color: #1f2937;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.35rem 0.6rem;
+      border-radius: 6px;
+    }
+    nav a:hover {
+      background: #eef2ff;
+      color: #1d4ed8;
+    }
+    .hero {
+      background: linear-gradient(135deg, #111827, #374151);
+      color: #ffffff;
+      text-align: center;
+      padding: 4rem 1.5rem;
+    }
+    .hero h1 {
+      font-size: 2.25rem;
+      margin-bottom: 1rem;
+    }
+    .btn-primary {
+      display: inline-block;
+      background: #ffffff;
+      color: #111827;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.7rem 1.4rem;
+      border-radius: 6px;
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .card h2 {
+      font-size: 1.15rem;
+      text-transform: uppercase;
+      color: #1d4ed8;
+      margin-bottom: 0.4rem;
+    }
+    .card p {
+      color: #4b5563;
+      font-size: 0.95rem;
+    }
+    .card a {
+      align-self: flex-start;
+      color: #111827;
+      border: 1px solid #111827;
+      text-decoration: none;
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+    .card a:hover {
+      background: #111827;
+      color: #ffffff;
+    }
+    .highlights {
+      background: #111827;
+      color: #f9fafb;
+      padding: 3rem 1.5rem;
+    }
+    .highlights ul {
+      max-width: 1080px;
+      margin: 0 auto;
+      list-style: none;
+      display: grid;
+      gap: 0.9rem;
+    }
+    .highlights li::before {
+      content: "★ ";
+      color: #fbbf24;
+    }
+    footer {
+      background: #0b0f19;
+      color: #d1d5db;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      font-size: 0.9rem;
+    }
+    footer p + p {
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Navegación principal">
+      <a href="Principal.html">Principal</a>
+      <a href="Pisco-Sour.html">Pisco Sour</a>
+      <a href="Crema-de-Pisco.html">Crema de Pisco</a>
+      <a href="Cachina.html">Cachina</a>
+      <a href="Acholado.html">Acholado</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Pisco bebida</h1>
+    <a href="#detalles" class="btn-primary">Leer ahora</a>
+  </section>
+
+  <main class="container">
+    <section class="grid" aria-label="Variedades y preparaciones">
+      <article class="card">
+        <div>
+          <h2>Pisco Sour</h2>
+          <p>Preparado con pisco y zumo de limón.</p>
+        </div>
+        <a href="Pisco-Sour.html">VER AHORA</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h2>Cachina</h2>
+          <p>Vino joven con máximo exprimido de las uvas.</p>
+        </div>
+        <a href="Cachina.html">VER AHORA</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h2>Crema Pisco</h2>
+          <p>Mezcla de pisco, leche, varias frutas, chocolate.</p>
+        </div>
+        <a href="Crema-de-Pisco.html">VER AHORA</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h2>Acholado</h2>
+          <p>Elaborado con dos o más cepas de uvas.</p>
+        </div>
+        <a href="Acholado.html">VER AHORA</a>
+      </article>
+    </section>
+  </main>
+
+  <section id="detalles" class="highlights">
+    <ul>
+      <li>Variedad de Piscos seleccionados que pueden integrar diferentes sabores y características.</li>
+      <li>Elige tu opción para poder tener más detalle de la bebida.</li>
+      <li>Gran aporte de consumidores y productores locales.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Muestra de varias bebidas elaboradas en Perú y Chile</p>
+    <p>Creado por Tomás Raspo</p>
+  </footer>
+</body>
+</html>
