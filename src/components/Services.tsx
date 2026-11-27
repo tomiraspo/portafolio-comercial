@@ -1,0 +1,58 @@
+import { SERVICES } from '../data/portfolioData';
+import { useLanguage } from '../Context/LanguageContext';
+
+export function Services() {
+  const { lang, t } = useLanguage();
+  const isEn = lang === 'en';
+
+  return (
+    <section id="servicios" className="border-t border-neutral-200 py-20 sm:py-24">
+      <div className="mx-auto max-w-5xl px-6">
+        <div className="flex items-baseline justify-between mb-12">
+          <h2 className="text-2xl font-normal tracking-tight text-neutral-950 sm:text-3xl">
+            {t.services.heading}
+          </h2>
+          <span className="text-sm text-neutral-500">{t.services.label}</span>
+        </div>
+
+        <div className="divide-y divide-neutral-200 border-t border-b border-neutral-200">
+          {SERVICES.map((service, idx) => {
+            const title = isEn ? service.titleEn : service.title;
+            const tag = isEn ? service.tagEn : service.tag;
+            const solution = isEn ? service.solutionEn : service.solution;
+            const deliverables = isEn ? service.deliverablesEn : service.deliverables;
+
+            return (
+              <div
+                key={service.id}
+                className="grid grid-cols-1 gap-4 py-8 md:grid-cols-12 md:gap-8"
+              >
+                <div className="md:col-span-1 text-xs text-neutral-400 pt-1">
+                  0{idx + 1}
+                </div>
+
+                <div className="md:col-span-4">
+                  <h3 className="text-lg font-medium text-neutral-950">
+                    {title}
+                  </h3>
+                  <p className="mt-1 text-xs text-neutral-500">
+                    {tag}
+                  </p>
+                </div>
+
+                <div className="md:col-span-7">
+                  <p className="text-sm font-light leading-relaxed text-neutral-600">
+                    {solution}
+                  </p>
+                  <p className="mt-3 text-xs text-neutral-500">
+                    {t.services.deliverablePrefix} {deliverables.join(' · ')}
+                  </p>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}

@@ -1,0 +1,32 @@
+import React from 'react';
+import { useLanguage } from '../Context/LanguageContext';
+
+export const WhyMe: React.FC = () => {
+  const { t } = useLanguage();
+
+  return (
+    <section className="border-t border-neutral-200 py-20 sm:py-24">
+      <div className="mx-auto max-w-5xl px-6">
+        <div className="flex items-baseline justify-between mb-12">
+          <h2 className="text-2xl font-normal tracking-tight text-neutral-950 sm:text-3xl">
+            {t.whyMe.heading}
+          </h2>
+          <span className="text-sm text-neutral-500">{t.whyMe.label}</span>
+        </div>
+
+        <div className="grid grid-cols-1 gap-x-12 gap-y-10 sm:grid-cols-2">
+          {t.whyMe.items.map((item) => (
+            <div key={item.title} className="border-t border-neutral-200 pt-5">
+              <h3 className="text-base font-medium text-neutral-950">
+                {item.title}
+              </h3>
+              <p className="mt-2 text-sm font-light leading-relaxed text-neutral-600">
+                {item.detail}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
