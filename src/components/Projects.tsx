@@ -18,6 +18,25 @@ function ProjectCard({ project, index, isEn, t }: ProjectCardProps) {
   const title = isEn ? project.titleEn : project.title;
   const impact = isEn ? project.impactEn : project.impact;
 
+  const previewContent = !imgError ? (
+    <img
+      src={project.imageUrl}
+      alt={title}
+      onError={() => setImgError(true)}
+      className="block h-full w-full object-cover"
+    />
+  ) : (
+    <div className="flex h-full w-full flex-col items-center justify-center px-6 text-center">
+      <p className="max-w-full truncate text-sm text-neutral-500">
+        {t.projects.previewLabel} · {title}
+      </p>
+      <p className="mt-1 max-w-full break-all text-xs text-neutral-400">
+        {t.projects.captureHint}
+        {project.imageUrl}
+      </p>
+    </div>
+  );
+
   return (
     <article className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
       <div className="lg:col-span-8 min-w-0">
@@ -44,23 +63,18 @@ function ProjectCard({ project, index, isEn, t }: ProjectCardProps) {
                 preload="metadata"
                 className="block h-full w-full object-cover"
               />
-            ) : !imgError ? (
-              <img
-                src={project.imageUrl}
-                alt={title}
-                onError={() => setImgError(true)}
-                className="block h-full w-full object-cover"
-              />
+            ) : project.liveUrl ? (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={title}
+                className="block h-full w-full"
+              >
+                {previewContent}
+              </a>
             ) : (
-              <div className="flex h-full w-full flex-col items-center justify-center px-6 text-center">
-                <p className="max-w-full truncate text-sm text-neutral-500">
-                  {t.projects.previewLabel} · {title}
-                </p>
-                <p className="mt-1 max-w-full break-all text-xs text-neutral-400">
-                  {t.projects.captureHint}
-                  {project.imageUrl}
-                </p>
-              </div>
+              previewContent
             )}
           </div>
         </div>
