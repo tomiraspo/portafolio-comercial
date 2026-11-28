@@ -54,12 +54,12 @@ export const PROJECTS: ProjectCaseStudy[] = [
     title: 'Catálogo Web de Variedades y Recetas de Pisco',
     titleEn: 'Pisco Varieties & Recipes Web Catalog',
     problem: 'Información dispersa en múltiples páginas sueltas sin una estructura clara de catálogo.',
-    solution: 'Secciones dedicadas por variedad (Acholado, Cachina, Crema de Pisco, Pisco Sour) y guías.',
+    solution: 'Catálogo navegable por variedad (Pisco Sour, Crema de Pisco, Cachina, Acholado) con recetas interactivas y tienda con carrito.',
     impact: 'Presentación ordenada de variedades y recetas en un catálogo web navegable.',
     impactEn: 'Structured presentation of varieties and traditional recipes in a browsable catalog.',
-    stack: ['HTML5', 'CSS3', 'JavaScript'],
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
     imageUrl: '/screenshots/pisco-catalog.png',
-    liveUrl: 'https://piscos.vercel.app/Principal.html',
+    liveUrl: 'https://piscos-react.vercel.app',
   },
 ];
 
