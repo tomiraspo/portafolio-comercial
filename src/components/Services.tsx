@@ -6,13 +6,13 @@ export function Services() {
   const isEn = lang === 'en';
 
   return (
-    <section id="servicios" className="border-t border-neutral-200 py-20 sm:py-24">
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="flex items-baseline justify-between mb-12">
+    <section id="servicios" className="border-t border-neutral-200 py-14 sm:py-24">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <div className="mb-10 flex flex-col gap-1 sm:mb-12 sm:flex-row sm:items-baseline sm:justify-between">
           <h2 className="text-2xl font-normal tracking-tight text-neutral-950 sm:text-3xl">
             {t.services.heading}
           </h2>
-          <span className="text-sm text-neutral-500">{t.services.label}</span>
+          <span className="text-xs sm:text-sm text-neutral-500">{t.services.label}</span>
         </div>
 
         <div className="divide-y divide-neutral-200 border-t border-b border-neutral-200">
@@ -25,9 +25,9 @@ export function Services() {
             return (
               <div
                 key={service.id}
-                className="grid grid-cols-1 gap-4 py-8 md:grid-cols-12 md:gap-8"
+                className="grid grid-cols-1 gap-3 py-6 sm:py-8 md:grid-cols-12 md:gap-8"
               >
-                <div className="md:col-span-1 text-xs text-neutral-400 pt-1">
+                <div className="md:col-span-1 text-xs text-neutral-400 md:pt-1">
                   0{idx + 1}
                 </div>
 

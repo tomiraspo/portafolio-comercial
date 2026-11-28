@@ -5,45 +5,45 @@ export const Navbar: React.FC = () => {
   const { lang, setLang, t } = useLanguage();
 
   return (
-    <header className="border-b border-neutral-200 bg-white">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3.5 sm:px-6 sm:py-5">
+    <header className="sticky top-0 z-30 border-b border-neutral-200 bg-white/95 backdrop-blur-sm">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3 sm:px-6 sm:py-5">
         <a
           href="#"
-          className="shrink-0 whitespace-nowrap text-sm font-medium tracking-tight text-neutral-900 sm:text-base"
+          className="inline-flex min-h-[40px] shrink-0 items-center whitespace-nowrap text-sm font-medium tracking-tight text-neutral-900 sm:text-base"
         >
           Tomás Raspo
         </a>
 
-        <div className="flex min-w-0 items-center gap-2.5 sm:gap-7">
-          <nav className="flex items-center gap-2.5 text-xs text-neutral-600 sm:gap-7 sm:text-sm">
+        <div className="flex min-w-0 items-center gap-2 sm:gap-7">
+          <nav className="flex items-center gap-3 text-xs text-neutral-600 sm:gap-7 sm:text-sm">
             <a
               href="#proyectos"
-              className="whitespace-nowrap hover:text-neutral-950 transition-colors"
+              className="inline-flex min-h-[36px] items-center whitespace-nowrap hover:text-neutral-950 transition-colors"
             >
               {t.nav.projects}
             </a>
             <a
               href="#servicios"
-              className="whitespace-nowrap hover:text-neutral-950 transition-colors"
+              className="inline-flex min-h-[36px] items-center whitespace-nowrap hover:text-neutral-950 transition-colors"
             >
               {t.nav.services}
             </a>
             <a
               href="#contacto"
-              className="whitespace-nowrap hover:text-neutral-950 transition-colors"
+              className="inline-flex min-h-[36px] items-center whitespace-nowrap hover:text-neutral-950 transition-colors"
             >
               {t.nav.contact}
             </a>
           </nav>
 
-          <div className="flex shrink-0 items-center gap-1 border-l border-neutral-200 pl-2.5 text-xs sm:gap-1.5 sm:pl-5">
+          <div className="flex shrink-0 items-center gap-1 border-l border-neutral-200 pl-2 text-xs sm:gap-1.5 sm:pl-5">
             <button
               type="button"
               onClick={() => setLang('es')}
               className={
                 lang === 'es'
-                  ? 'whitespace-nowrap font-medium text-neutral-950 underline underline-offset-4'
-                  : 'whitespace-nowrap text-neutral-400 hover:text-neutral-700'
+                  ? 'inline-flex min-h-[36px] items-center px-1 whitespace-nowrap font-medium text-neutral-950 underline underline-offset-4 cursor-pointer'
+                  : 'inline-flex min-h-[36px] items-center px-1 whitespace-nowrap text-neutral-400 hover:text-neutral-700 cursor-pointer'
               }
             >
               ES
@@ -54,8 +54,8 @@ export const Navbar: React.FC = () => {
               onClick={() => setLang('en')}
               className={
                 lang === 'en'
-                  ? 'whitespace-nowrap font-medium text-neutral-950 underline underline-offset-4'
-                  : 'whitespace-nowrap text-neutral-400 hover:text-neutral-700'
+                  ? 'inline-flex min-h-[36px] items-center px-1 whitespace-nowrap font-medium text-neutral-950 underline underline-offset-4 cursor-pointer'
+                  : 'inline-flex min-h-[36px] items-center px-1 whitespace-nowrap text-neutral-400 hover:text-neutral-700 cursor-pointer'
               }
             >
               EN
