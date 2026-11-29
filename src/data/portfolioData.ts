@@ -59,7 +59,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     impactEn: 'Structured presentation of varieties and traditional recipes in a browsable catalog.',
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
     imageUrl: '/screenshots/pisco-catalog.png',
-    liveUrl: 'https://piscos-react.vercel.app',
+    liveUrl: 'https://piscos-react-indol.vercel.app',
   },
 ];
 
