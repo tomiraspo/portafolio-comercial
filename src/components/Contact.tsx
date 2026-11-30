@@ -103,7 +103,8 @@ export function Contact() {
                       value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
                       className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-base sm:text-sm text-neutral-950 placeholder-neutral-400 focus:border-neutral-950 focus:outline-none"
-                    />
+                    maxLength={100}
+                      />
                   </div>
                   <div>
                     <label className="block text-xs text-neutral-500 mb-1.5">
@@ -116,7 +117,8 @@ export function Contact() {
                       value={form.email}
                       onChange={(e) => setForm({ ...form, email: e.target.value })}
                       className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-base sm:text-sm text-neutral-950 placeholder-neutral-400 focus:border-neutral-950 focus:outline-none"
-                    />
+                    maxLength={120}
+                      />
                   </div>
                 </div>
 
@@ -148,7 +150,8 @@ export function Contact() {
                     value={form.notes}
                     onChange={(e) => setForm({ ...form, notes: e.target.value })}
                     className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-base sm:text-sm text-neutral-950 placeholder-neutral-400 focus:border-neutral-950 focus:outline-none"
-                  />
+                  maxLength={1500}
+                    />
                 </div>
 
                 <button
