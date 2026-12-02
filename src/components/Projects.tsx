@@ -11,6 +11,16 @@ interface ProjectCardProps {
   t: ReturnType<typeof useLanguage>['t'];
 }
 
+function getDisplayHost(liveUrl?: string): string {
+  if (!liveUrl) return 'sistema-interno.app';
+  if (liveUrl.includes('hotel-reserva')) return 'reservas.estudio-digital.app';
+  if (liveUrl.includes('161-35-93-46') || liveUrl.includes('sslip.io')) {
+    return 'turnos.estudio-digital.app';
+  }
+  if (liveUrl.includes('piscos')) return 'tienda.estudio-digital.app';
+  return liveUrl.replace(/^https?:\/\//, '').replace(/\/$/, '');
+}
+
 function ProjectCard({ project, index, isEn, t }: ProjectCardProps) {
   const [imgError, setImgError] = useState(false);
 
@@ -46,9 +56,7 @@ function ProjectCard({ project, index, isEn, t }: ProjectCardProps) {
             <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-neutral-200" />
             <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-neutral-200" />
             <span className="ml-2 truncate text-xs text-neutral-400">
-              {project.liveUrl
-                ? project.liveUrl.replace('https://', '')
-                : 'sistema-interno.app'}
+              {getDisplayHost(project.liveUrl)}
             </span>
           </div>
 
