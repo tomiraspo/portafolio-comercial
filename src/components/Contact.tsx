@@ -3,14 +3,12 @@ import { ArrowUpRight, Check } from 'lucide-react';
 import { useLanguage } from '../Context/LanguageContext';
 import type { ServiceCategoryId } from '../types/portfolio';
 
-const CONTACT_LINKS = {
-  upwork: 'https://www.upwork.com',
-  workana: 'https://www.workana.com',
-  linkedin: 'https://www.linkedin.com',
-};
+const WORKANA_PROFILE_URL =
+  'https://www.workana.com/freelancer/55aa50412bd0ecaa5ccb9ece5e92436f';
 
 export function Contact() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
+  const isEn = lang === 'en';
   const [sent, setSent] = useState(false);
   const [form, setForm] = useState<{
     name: string;
@@ -56,30 +54,15 @@ export function Contact() {
               {t.contact.billingSummary}
             </p>
 
-            <div className="mt-6 flex flex-wrap gap-5 text-sm sm:mt-8">
+            <div className="mt-6 flex flex-wrap gap-3 text-sm sm:mt-8">
               <a
-                href={CONTACT_LINKS.upwork}
+                href={WORKANA_PROFILE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-[40px] items-center gap-1 text-neutral-900 underline underline-offset-4 hover:text-neutral-600"
+                className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full bg-emerald-600 px-5 py-2 font-medium text-white shadow-xs hover:bg-emerald-700 transition-colors"
               >
-                Upwork <ArrowUpRight className="h-3.5 w-3.5" />
-              </a>
-              <a
-                href={CONTACT_LINKS.workana}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-[40px] items-center gap-1 text-neutral-900 underline underline-offset-4 hover:text-neutral-600"
-              >
-                Workana <ArrowUpRight className="h-3.5 w-3.5" />
-              </a>
-              <a
-                href={CONTACT_LINKS.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-[40px] items-center gap-1 text-neutral-600 hover:text-neutral-950"
-              >
-                LinkedIn <ArrowUpRight className="h-3.5 w-3.5" />
+                {isEn ? 'Hire via Workana' : 'Contratar en Workana'}
+                <ArrowUpRight className="h-4 w-4" />
               </a>
             </div>
           </div>

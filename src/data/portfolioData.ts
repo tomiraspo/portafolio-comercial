@@ -208,12 +208,12 @@ export const SERVICES: ServicePillar[] = [
 export const REFERENCES: ReferenceEndorsement[] = [
   {
     id: 'peer-portugal-brazil',
-    author: 'Compañero de equipo · Portugal / Brasil',
+    author: 'Mariane · Brasil / Portugal',
     role: 'Colaboración en ingeniería y análisis funcional',
     roleEn: 'Engineering & functional analysis collaboration',
     regionContext: 'Equipo internacional en Portugal',
     regionContextEn: 'International team in Portugal',
-    credentialBadge: 'Referencia de compañero · PT / BR',
+    credentialBadge: 'Referencia de colega · PT / BR',
     credentialBadgeEn: 'Peer Endorsement · PT / BR',
     quote:
       'Tomás combina análisis funcional claro con ejecución confiable en entornos multiculturales. Ordena requerimientos complejos y entrega soluciones prácticas sin fricciones.',
@@ -222,7 +222,7 @@ export const REFERENCES: ReferenceEndorsement[] = [
   },
   {
     id: 'letter-italy',
-    author: 'Colega · Italia',
+    author: 'Referencia Institucional · Italia',
     role: 'Carta de referencia formal (inglés e italiano)',
     roleEn: 'Formal reference letter (English & Italian)',
     regionContext: 'Experiencia profesional en Italia',

@@ -22,14 +22,20 @@ export const References: React.FC = () => {
             const regionContext = isEn ? refItem.regionContextEn : refItem.regionContext;
             const badge = isEn ? refItem.credentialBadgeEn : refItem.credentialBadge;
             const quote = isEn ? refItem.quoteEn : refItem.quote;
+            const initials = refItem.author
+              .split(' ')
+              .slice(0, 2)
+              .map((part) => part[0])
+              .join('')
+              .toUpperCase();
 
             return (
               <article
                 key={refItem.id}
-                className="flex flex-col justify-between border-t border-neutral-200 pt-6"
+                className="flex flex-col justify-between rounded-xl border border-neutral-200 bg-neutral-50/40 p-6"
               >
                 <div>
-                  <span className="inline-block rounded-full border border-neutral-200 bg-neutral-50 px-3 py-1 text-[11px] font-medium text-neutral-700">
+                  <span className="inline-block rounded-full border border-neutral-200 bg-white px-3 py-1 text-[11px] font-medium text-neutral-700">
                     {badge}
                   </span>
                   <blockquote className="mt-4 text-sm font-light leading-relaxed text-neutral-700">
@@ -37,11 +43,16 @@ export const References: React.FC = () => {
                   </blockquote>
                 </div>
 
-                <div className="mt-6 border-t border-neutral-100 pt-4">
-                  <p className="text-sm font-medium text-neutral-950">{refItem.author}</p>
-                  <p className="mt-0.5 text-xs text-neutral-500">
-                    {role} · {regionContext}
-                  </p>
+                <div className="mt-6 flex items-center gap-3 border-t border-neutral-200/80 pt-4">
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-neutral-300 bg-white text-xs font-semibold text-neutral-800">
+                    {initials}
+                  </div>
+                  <div>
+                    <p className="text-sm font-medium text-neutral-950">{refItem.author}</p>
+                    <p className="mt-0.5 text-xs text-neutral-500">
+                      {role} · {regionContext}
+                    </p>
+                  </div>
                 </div>
               </article>
             );
