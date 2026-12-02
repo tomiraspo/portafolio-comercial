@@ -208,30 +208,44 @@ export const SERVICES: ServicePillar[] = [
 export const REFERENCES: ReferenceEndorsement[] = [
   {
     id: 'peer-portugal-brazil',
-    author: 'Mariane · Brasil / Portugal',
-    role: 'Colaboración en ingeniería y análisis funcional',
-    roleEn: 'Engineering & functional analysis collaboration',
-    regionContext: 'Equipo internacional en Portugal',
-    regionContextEn: 'International team in Portugal',
-    credentialBadge: 'Referencia de colega · PT / BR',
+    author: 'Mariane Cruz · Brasil / Portugal',
+    role: 'Colaboración en equipo · Cumplimiento y ejecución',
+    roleEn: 'Team collaboration · Reliable delivery & execution',
+    regionContext: 'Equipo internacional en Portugal (2024)',
+    regionContextEn: 'International team in Portugal (2024)',
+    credentialBadge: 'Referencia de compañera · PT / BR',
     credentialBadgeEn: 'Peer Endorsement · PT / BR',
     quote:
-      'Tomás combina análisis funcional claro con ejecución confiable en entornos multiculturales. Ordena requerimientos complejos y entrega soluciones prácticas sin fricciones.',
+      'Destaca por su puntualidad, orden y compromiso constante para entregar cada etapa a tiempo. Un perfil confiable con el que da tranquilidad trabajar a distancia.',
     quoteEn:
-      'Tomás pairs clear functional analysis with dependable execution in cross-cultural teams. He structures complex requirements and delivers practical solutions smoothly.',
+      'Stands out for punctuality, structure, and steady commitment to delivering every milestone on time. A dependable partner you can trust in remote collaboration.',
   },
   {
     id: 'letter-italy',
-    author: 'Referencia Institucional · Italia',
-    role: 'Carta de referencia formal (inglés e italiano)',
-    roleEn: 'Formal reference letter (English & Italian)',
-    regionContext: 'Experiencia profesional en Italia',
-    regionContextEn: 'Work experience in Italy',
-    credentialBadge: 'Carta de referencia formal · IT (EN / IT)',
-    credentialBadgeEn: 'Formal Reference Letter · IT (EN / IT)',
+    author: 'ITES "Alberto Pitentino" · Mantova, Italia',
+    role: 'Carta de referencia institucional (inglés e italiano)',
+    roleEn: 'Formal institutional reference letter (English & Italian)',
+    regionContext: 'Respaldo oficial en Italia (2025)',
+    regionContextEn: 'Official endorsement in Italy (2025)',
+    credentialBadge: 'Carta oficial verificable · IT (EN / IT)',
+    credentialBadgeEn: 'Verified Official Letter · IT (EN / IT)',
     quote:
-      'Demostró rápida adaptación, criterio técnico y compromiso constante en proyectos reales. Resuelve con autonomía y mantiene una comunicación clara con distintos perfiles.',
+      'Avala su rápida adaptación en entornos internacionales, comunicación clara entre perfiles diversos y criterio práctico aplicando inteligencia artificial y mejora de procesos.',
     quoteEn:
-      'He showed strong adaptability, technical judgment, and steady follow-through on real deliverables. He works independently and communicates clearly across stakeholders.',
+      'Endorses his fast adaptability in international settings, clear communication across stakeholders, and practical judgment applying AI and structured workflows.',
+  },
+  {
+    id: 'leadership-aiesec',
+    author: 'AIESEC Leadership Development',
+    role: 'Coordinación y liderazgo en proyectos internacionales',
+    roleEn: 'Leadership & coordination in international initiatives',
+    regionContext: 'Portugal (2024) · Italia (2025)',
+    regionContextEn: 'Portugal (2024) · Italy (2025)',
+    credentialBadge: 'Liderazgo internacional · Credenciales verificables',
+    credentialBadgeEn: 'Global Leadership · Verified Credentials',
+    quote:
+      'Respalda su autonomía para organizar prioridades, alinear equipos multiculturales y llevar objetivos a producción sin depender de microgestión.',
+    quoteEn:
+      'Backs his autonomy to organize priorities, align cross-cultural teams, and drive deliverables to completion without micromanagement.',
   },
 ];

@@ -126,8 +126,8 @@ const DICTIONARY: Record<Language, Dictionary> = {
     },
     references: {
       heading: 'Referencias y respaldos',
-      label: '04 — Experiencia verificable en equipo',
-      ctaText: 'Coordinar llamada de alcance',
+      label: '04 — Cumplimiento, adaptabilidad y respaldo real',
+      ctaText: 'Pedir propuesta y arranque',
     },
     contact: {
       label: '05 — Contacto',
@@ -230,8 +230,8 @@ const DICTIONARY: Record<Language, Dictionary> = {
     },
     references: {
       heading: 'References & endorsements',
-      label: '04 — International team track record',
-      ctaText: 'Book a quick scoping call',
+      label: '04 — Reliable delivery & international track record',
+      ctaText: 'Request a fast scope',
     },
     contact: {
       label: '05 — Contact',
