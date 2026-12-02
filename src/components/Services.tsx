@@ -47,6 +47,14 @@ export function Services() {
                   <p className="mt-3 text-xs text-neutral-500">
                     {t.services.deliverablePrefix} {deliverables.join(' · ')}
                   </p>
+                  <div className="mt-4">
+                    <a
+                      href="#contacto"
+                      className="inline-flex items-center text-xs font-medium text-neutral-950 underline underline-offset-4 hover:text-neutral-600 transition-colors"
+                    >
+                      {t.services.ctaText} →
+                    </a>
+                  </div>
                 </div>
               </div>
             );

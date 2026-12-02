@@ -5,7 +5,7 @@ export const WhyMe: React.FC = () => {
   const { t } = useLanguage();
 
   return (
-    <section className="border-t border-neutral-200 py-14 sm:py-24">
+    <section id="por-que-trabajar-conmigo" className="border-t border-neutral-200 py-14 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mb-10 flex flex-col gap-1 sm:mb-12 sm:flex-row sm:items-baseline sm:justify-between">
           <h2 className="text-2xl font-normal tracking-tight text-neutral-950 sm:text-3xl">

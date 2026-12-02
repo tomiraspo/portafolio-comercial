@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ArrowUpRight, Check } from 'lucide-react';
 import { useLanguage } from '../Context/LanguageContext';
+import type { ServiceCategoryId } from '../types/portfolio';
 
 const CONTACT_LINKS = {
   upwork: 'https://www.upwork.com',
@@ -11,19 +12,28 @@ const CONTACT_LINKS = {
 export function Contact() {
   const { t } = useLanguage();
   const [sent, setSent] = useState(false);
-  const [form, setForm] = useState({
+  const [form, setForm] = useState<{
+    name: string;
+    email: string;
+    projectType: ServiceCategoryId;
+    notes: string;
+  }>({
     name: '',
     email: '',
-    projectType: t.contact.projectTypes[0],
+    projectType: t.contact.projectTypes[0].value,
     notes: '',
   });
 
   useEffect(() => {
     setForm((prev) => ({
       ...prev,
-      projectType: t.contact.projectTypes[0],
+      projectType: prev.projectType || t.contact.projectTypes[0].value,
     }));
   }, [t]);
+
+  const selectedLabel =
+    t.contact.projectTypes.find((item) => item.value === form.projectType)?.label ??
+    t.contact.projectTypes[0].label;
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -41,6 +51,9 @@ export function Contact() {
             </h2>
             <p className="mt-4 text-sm font-light leading-relaxed text-neutral-600">
               {t.contact.subtitle}
+            </p>
+            <p className="mt-3 text-xs leading-relaxed text-neutral-500">
+              {t.contact.billingSummary}
             </p>
 
             <div className="mt-6 flex flex-wrap gap-5 text-sm sm:mt-8">
@@ -79,7 +92,7 @@ export function Contact() {
                   {t.contact.sentTitle}
                 </div>
                 <p className="mt-2 text-sm font-light text-neutral-600">
-                  {t.contact.sentBody(form.name, form.projectType)}
+                  {t.contact.sentBody(form.name, selectedLabel)}
                 </p>
                 <button
                   type="button"
@@ -99,12 +112,12 @@ export function Contact() {
                     <input
                       type="text"
                       required
+                      maxLength={100}
                       placeholder={t.contact.namePlaceholder}
                       value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
                       className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-base sm:text-sm text-neutral-950 placeholder-neutral-400 focus:border-neutral-950 focus:outline-none"
-                    maxLength={100}
-                      />
+                    />
                   </div>
                   <div>
                     <label className="block text-xs text-neutral-500 mb-1.5">
@@ -113,12 +126,12 @@ export function Contact() {
                     <input
                       type="email"
                       required
+                      maxLength={120}
                       placeholder={t.contact.emailPlaceholder}
                       value={form.email}
                       onChange={(e) => setForm({ ...form, email: e.target.value })}
                       className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-base sm:text-sm text-neutral-950 placeholder-neutral-400 focus:border-neutral-950 focus:outline-none"
-                    maxLength={120}
-                      />
+                    />
                   </div>
                 </div>
 
@@ -128,12 +141,14 @@ export function Contact() {
                   </label>
                   <select
                     value={form.projectType}
-                    onChange={(e) => setForm({ ...form, projectType: e.target.value })}
+                    onChange={(e) =>
+                      setForm({ ...form, projectType: e.target.value as ServiceCategoryId })
+                    }
                     className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-base sm:text-sm text-neutral-950 focus:border-neutral-950 focus:outline-none"
                   >
-                    {t.contact.projectTypes.map((option) => (
-                      <option key={option} value={option}>
-                        {option}
+                    {t.contact.projectTypes.map((opt) => (
+                      <option key={opt.value} value={opt.value}>
+                        {opt.label}
                       </option>
                     ))}
                   </select>
@@ -146,17 +161,17 @@ export function Contact() {
                   <textarea
                     rows={4}
                     required
+                    maxLength={1500}
                     placeholder={t.contact.notesPlaceholder}
                     value={form.notes}
                     onChange={(e) => setForm({ ...form, notes: e.target.value })}
                     className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-base sm:text-sm text-neutral-950 placeholder-neutral-400 focus:border-neutral-950 focus:outline-none"
-                  maxLength={1500}
-                    />
+                  />
                 </div>
 
                 <button
                   type="submit"
-                  className="inline-flex min-h-[44px] w-full sm:w-auto items-center justify-center rounded-full bg-neutral-950 px-6 py-2.5 text-sm font-medium text-white hover:bg-neutral-800 transition-colors cursor-pointer"
+                  className="inline-flex min-h-[44px] items-center rounded-full bg-neutral-950 px-6 py-2.5 text-sm font-medium text-white hover:bg-neutral-800 transition-colors cursor-pointer"
                 >
                   {t.contact.submitButton}
                 </button>
@@ -168,5 +183,3 @@ export function Contact() {
     </section>
   );
 }
-
-export default Contact;

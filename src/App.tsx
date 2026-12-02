@@ -4,6 +4,7 @@ import { Hero } from './components/Hero';
 import { Projects } from './components/Projects';
 import { Services } from './components/Services';
 import { WhyMe } from './components/WhyMe';
+import { References } from './components/References';
 import { Contact } from './components/Contact';
 
 export function App() {
@@ -16,6 +17,7 @@ export function App() {
           <Projects />
           <Services />
           <WhyMe />
+          <References />
           <Contact />
         </main>
         <footer className="border-t border-neutral-200 py-8 text-xs text-neutral-500">
