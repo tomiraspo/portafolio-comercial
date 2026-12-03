@@ -180,7 +180,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
     },
     hero: {
       eyebrow: 'Web systems · Booking & E-Commerce · Automation & Data',
-      title: 'Production-ready digital systems built to convert and scale.',
+      title: 'Digital systems built to get more clients and grow your sales.',
       subtitle:
         'I help businesses capture direct bookings, increase storefront conversion, and automate workflows or reporting with SQL, n8n, and tailored web engineering.',
       primaryCta: 'Request a fast scope',
