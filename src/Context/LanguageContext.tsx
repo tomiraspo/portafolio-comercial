@@ -1,9 +1,10 @@
-import React, { createContext, useContext, useState } from 'react';
+import React, { createContext, useContext, useEffect, useState } from 'react';
 import type { ContactProjectTypeOption, WhyMeItem } from '../types/portfolio';
 
 export type Language = 'es' | 'en';
 
 interface Dictionary {
+  pageTitle: string;
   nav: {
     projects: string;
     services: string;
@@ -66,6 +67,7 @@ interface Dictionary {
 
 const DICTIONARY: Record<Language, Dictionary> = {
   es: {
+    pageTitle: 'Tomás Raspo — Soluciones Web y Sistemas a Medida',
     nav: {
       projects: 'Soluciones',
       services: 'Qué hago',
@@ -170,6 +172,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
     },
   },
   en: {
+    pageTitle: 'Tomás Raspo — BI, Automation & Custom Web Systems',
     nav: {
       projects: 'Solutions',
       services: 'Services',
@@ -284,7 +287,12 @@ interface LanguageContextValue {
 const LanguageContext = createContext<LanguageContextValue | undefined>(undefined);
 
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [lang, setLang] = useState<Language>('es');
+  const [lang, setLang] = useState<Language>('en');
+
+  useEffect(() => {
+    document.title = DICTIONARY[lang].pageTitle;
+    document.documentElement.lang = lang;
+  }, [lang]);
 
   return (
     <LanguageContext.Provider value={{ lang, setLang, t: DICTIONARY[lang] }}>
