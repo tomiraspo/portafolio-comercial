@@ -28,7 +28,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     customizableNote: 'Personalizable a tarifas, políticas y marca del cliente.',
     customizableNoteEn: 'Customizable to client rates, policies, and brand.',
     stack: ['React', 'TypeScript', 'Python', 'Tailwind CSS'],
-    imageUrl: '/screenshots/frontend.png',
+    imageUrl: '/images/hotel.png',
     liveUrl: 'https://hotel-reserva-mvp.vercel.app/',
   },
   {
