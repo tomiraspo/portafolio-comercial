@@ -3,8 +3,8 @@ import { ArrowUpRight, Check } from 'lucide-react';
 import { useLanguage } from '../Context/LanguageContext';
 import type { ServiceCategoryId } from '../types/portfolio';
 
-const WORKANA_PROFILE_URL =
-  'https://www.workana.com/freelancer/55aa50412bd0ecaa5ccb9ece5e92436f';
+const WHATSAPP_URL =
+  'https://wa.me/5493492656199?text=Hola%20Tom%C3%A1s%2C%20vi%20tu%20portafolio%20y%20quiero%20consultar%20por%20un%20proyecto.';
 
 export function Contact() {
   const { lang, t } = useLanguage();
@@ -56,12 +56,12 @@ export function Contact() {
 
             <div className="mt-6 flex flex-wrap gap-3 text-sm sm:mt-8">
               <a
-                href={WORKANA_PROFILE_URL}
+                href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-[42px] items-center gap-1.5 rounded-full bg-emerald-600 px-5 py-2 font-medium text-white shadow-xs hover:bg-emerald-700 transition-colors"
               >
-                {isEn ? 'Hire via Workana' : 'Contratar en Workana'}
+                {isEn ? 'Hire via WhatsApp' : 'Contratar por WhatsApp'}
                 <ArrowUpRight className="h-4 w-4" />
               </a>
             </div>
@@ -77,57 +77,47 @@ export function Contact() {
                 <p className="mt-2 text-sm font-light text-neutral-600">
                   {t.contact.sentBody(form.name, selectedLabel)}
                 </p>
-                <button
-                  type="button"
-                  onClick={() => setSent(false)}
-                  className="mt-5 inline-flex min-h-[40px] items-center text-xs underline underline-offset-4 text-neutral-700 hover:text-neutral-950 cursor-pointer"
-                >
-                  {t.contact.sendAnother}
-                </button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5">
+              <form onSubmit={handleSubmit} className="space-y-4">
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                   <div>
-                    <label className="block text-xs text-neutral-500 mb-1.5">
+                    <label className="block text-xs text-neutral-600">
                       {t.contact.nameLabel}
                     </label>
                     <input
                       type="text"
                       required
-                      maxLength={100}
-                      placeholder={t.contact.namePlaceholder}
                       value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
-                      className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-base sm:text-sm text-neutral-950 placeholder-neutral-400 focus:border-neutral-950 focus:outline-none"
+                      placeholder={t.contact.namePlaceholder}
+                      className="mt-1.5 w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-sm text-neutral-950 outline-none focus:border-neutral-900"
                     />
                   </div>
                   <div>
-                    <label className="block text-xs text-neutral-500 mb-1.5">
+                    <label className="block text-xs text-neutral-600">
                       {t.contact.emailLabel}
                     </label>
                     <input
                       type="email"
                       required
-                      maxLength={120}
-                      placeholder={t.contact.emailPlaceholder}
                       value={form.email}
                       onChange={(e) => setForm({ ...form, email: e.target.value })}
-                      className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-base sm:text-sm text-neutral-950 placeholder-neutral-400 focus:border-neutral-950 focus:outline-none"
+                      placeholder={t.contact.emailPlaceholder}
+                      className="mt-1.5 w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-sm text-neutral-950 outline-none focus:border-neutral-900"
                     />
                   </div>
                 </div>
-
                 <div>
-                  <label className="block text-xs text-neutral-500 mb-1.5">
-                    {t.contact.typeLabel}
+                  <label className="block text-xs text-neutral-600">
+                    {t.contact.projectTypes[0]?.label ? (isEn ? 'Project type' : 'Tipo de proyecto') : ''}
                   </label>
                   <select
                     value={form.projectType}
                     onChange={(e) =>
                       setForm({ ...form, projectType: e.target.value as ServiceCategoryId })
                     }
-                    className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-base sm:text-sm text-neutral-950 focus:border-neutral-950 focus:outline-none"
+                    className="mt-1.5 w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-sm text-neutral-950 outline-none focus:border-neutral-900"
                   >
                     {t.contact.projectTypes.map((opt) => (
                       <option key={opt.value} value={opt.value}>
@@ -136,25 +126,22 @@ export function Contact() {
                     ))}
                   </select>
                 </div>
-
                 <div>
-                  <label className="block text-xs text-neutral-500 mb-1.5">
+                  <label className="block text-xs text-neutral-600">
                     {t.contact.notesLabel}
                   </label>
                   <textarea
                     rows={4}
                     required
-                    maxLength={1500}
-                    placeholder={t.contact.notesPlaceholder}
                     value={form.notes}
                     onChange={(e) => setForm({ ...form, notes: e.target.value })}
-                    className="w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-base sm:text-sm text-neutral-950 placeholder-neutral-400 focus:border-neutral-950 focus:outline-none"
+                    placeholder={t.contact.notesPlaceholder}
+                    className="mt-1.5 w-full border border-neutral-300 bg-white px-3.5 py-2.5 text-sm text-neutral-950 outline-none focus:border-neutral-900"
                   />
                 </div>
-
                 <button
                   type="submit"
-                  className="inline-flex min-h-[44px] items-center rounded-full bg-neutral-950 px-6 py-2.5 text-sm font-medium text-white hover:bg-neutral-800 transition-colors cursor-pointer"
+                  className="inline-flex min-h-[42px] items-center justify-center rounded-full bg-neutral-900 px-6 py-2.5 text-sm font-medium text-white hover:bg-neutral-800 transition-colors"
                 >
                   {t.contact.submitButton}
                 </button>
