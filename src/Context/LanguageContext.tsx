@@ -81,7 +81,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
       primaryCta: 'Solicitar propuesta rápida',
       secondaryCta: 'Ver soluciones',
       billingNote:
-        'Español e inglés (B2) · Experiencia en Argentina, Portugal e Italia · Upwork, Workana, Payoneer o facturación local',
+        'Español e inglés (B2) · Experiencia en Argentina, Portugal e Italia · Upwork, WhatsApp, Payoneer o facturación local',
     },
     projects: {
       heading: 'Soluciones implementables',
@@ -117,7 +117,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
         {
           title: 'Contratación y cobro sin fricción',
           detail:
-            'Opero con clientes locales e internacionales mediante Upwork, Workana, Payoneer o facturación local según lo que resulte más ágil para tu empresa.',
+            'Opero con clientes locales e internacionales mediante Upwork, WhatsApp, Payoneer o facturación local según lo que resulte más ágil para tu empresa.',
         },
         {
           title: 'Entrega ordenada y lista para crecer',
@@ -135,7 +135,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
       label: '05 — Contacto',
       heading: 'Empecemos tu proyecto.',
       subtitle:
-        'Contame qué necesitás resolver, tu plazo objetivo y tu canal preferido de contratación o pago (Upwork, Workana, Payoneer o facturación local).',
+        'Contame qué necesitás resolver, tu plazo objetivo y tu canal preferido de contratación o pago (Upwork, WhatsApp, Payoneer o facturación local).',
       billingSummary:
         'Atención en español e inglés (B2) · Zonas horarias LATAM, Europa y Norteamérica.',
       sentTitle: 'Consulta registrada',
@@ -186,7 +186,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
       primaryCta: 'Request a fast scope',
       secondaryCta: 'Explore solutions',
       billingNote:
-        'English (B2) & Spanish · Experience across Argentina, Portugal & Italy · Upwork, Workana, Payoneer or local invoicing',
+        'English (B2) & Spanish · Experience across Argentina, Portugal & Italy · Upwork, WhatsApp, Payoneer or local invoicing',
     },
     projects: {
       heading: 'Customizable solutions',
@@ -222,7 +222,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
         {
           title: 'Flexible international & local billing',
           detail:
-            'Seamless contracting and payments via Upwork, Workana, Payoneer, or local invoicing—removing procurement friction for global and regional clients.',
+            'Seamless contracting and payments via Upwork, WhatsApp, Payoneer, or local invoicing—removing procurement friction for global and regional clients.',
         },
         {
           title: 'Clean architecture ready to expand',
@@ -240,7 +240,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
       label: '05 — Contact',
       heading: 'Start your project.',
       subtitle:
-        'Share what you need to solve, your target timeline, and your preferred contracting or billing channel (Upwork, Workana, Payoneer, or local invoicing).',
+        'Share what you need to solve, your target timeline, and your preferred contracting or billing channel (Upwork, WhatsApp, Payoneer, or local invoicing).',
       billingSummary:
         'Working in English (B2) & Spanish · Flexible overlap across Americas and European time zones.',
       sentTitle: 'Inquiry received',
