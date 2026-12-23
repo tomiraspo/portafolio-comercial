@@ -9,9 +9,14 @@ export const Navbar: React.FC = () => {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3 sm:px-6 sm:py-5">
         <a
           href="#"
-          className="inline-flex min-h-[40px] shrink-0 items-center whitespace-nowrap text-sm font-medium tracking-tight text-neutral-900 sm:text-base"
+          className="inline-flex min-h-[40px] shrink-0 items-center gap-2.5 whitespace-nowrap text-sm font-medium tracking-tight text-neutral-900 sm:text-base"
         >
-          Tomás Raspo
+          <img
+            src="/Gemini_Generated_Image_f57de07fe53f67a1.jpeg"
+            alt="TR Digital Studio"
+            className="h-7 w-7 rounded-sm object-contain sm:h-8 sm:w-8"
+          />
+          <span>Tomás Raspo</span>
         </a>
 
         <div className="flex min-w-0 items-center gap-2 sm:gap-7">
