@@ -67,213 +67,189 @@ interface Dictionary {
 
 const DICTIONARY: Record<Language, Dictionary> = {
   es: {
-    pageTitle: 'Tomás Raspo — Soluciones Web y Sistemas a Medida',
+    pageTitle: 'Tomás Raspo — Sistemas web, automatización y datos',
     nav: {
-      projects: 'Soluciones',
+      projects: 'Proyectos',
       services: 'Qué hago',
       contact: 'Contacto',
     },
     hero: {
-      eyebrow: 'Sistemas web · Reservas & E-Commerce · Automatización & Datos',
-      title: 'Soluciones digitales listas para operar y generar ingresos.',
+      eyebrow: 'Sistemas web · Reservas y tiendas online · Automatización y datos',
+      title: 'Sistemas simples para que tu negocio funcione mejor.',
       subtitle:
-        'Ayudo a negocios a captar reservas directas, vender online con mayor conversión y automatizar procesos o reportes con SQL, n8n y desarrollo web a medida.',
-      primaryCta: 'Solicitar propuesta rápida',
-      secondaryCta: 'Ver soluciones',
+        'Te ayudo a recibir reservas directas, vender online y dejar de hacer tareas y reportes a mano.',
+      primaryCta: 'Contame tu idea',
+      secondaryCta: 'Ver proyectos',
       billingNote:
-        'Español e inglés (B2) · Experiencia en Argentina, Portugal e Italia · Upwork, WhatsApp, Payoneer o facturación local',
+        'Español e inglés (C1) · Experiencia en Argentina, Portugal e Italia · Upwork, WhatsApp, Payoneer o factura local',
     },
     projects: {
-      heading: 'Soluciones implementables',
-      label: '01 — Adaptables a tu operación',
+      heading: 'Proyectos que puedo adaptar',
+      label: '01 — Para tu forma de trabajar',
       previewLabel: 'Vista previa',
       captureHint: 'Imagen en public',
-      demoAccess: 'Acceso de muestra',
+      demoAccess: 'Acceso de prueba',
       userLabel: 'usuario',
       passLabel: 'clave',
-      openDemo: 'Ver implementación',
+      openDemo: 'Ver proyecto',
       sourceCode: 'Código fuente',
     },
     services: {
-      heading: 'Qué construyo',
-      label: '02 — De punta a punta · Alcance claro',
-      deliverablePrefix: 'Entregables:',
-      ctaText: 'Cotizar este servicio',
+      heading: 'Qué hago',
+      label: '02 — De principio a fin',
+      deliverablePrefix: 'Incluye:',
+      ctaText: 'Consultar por este servicio',
     },
     whyMe: {
       heading: 'Por qué trabajar conmigo',
-      label: '03 — Alcance internacional · Cero fricción',
+      label: '03 — Cómo trabajo',
       items: [
         {
-          title: 'Enfoque comercial y análisis funcional',
+          title: 'Primero entiendo tu negocio',
           detail:
-            'No entrego piezas aisladas: traduzco reglas de negocio, flujos de venta o reservas y métricas clave en soluciones que el equipo usa desde el día uno.',
+            'Antes de programar, te escucho: cómo vendés, cómo reservan tus clientes y qué datos necesitás ver.',
         },
         {
           title: 'Experiencia en Argentina, Portugal e Italia',
           detail:
-            'Trabajé en entornos internacionales y remotos coordinando prioridades entre distintas zonas horarias en español e inglés (nivel B2).',
+            'Trabajé con equipos internacionales y a distancia, en español y en inglés (C1).',
         },
         {
-          title: 'Contratación y cobro sin fricción',
+          title: 'Pagás como te resulte cómodo',
           detail:
-            'Opero con clientes locales e internacionales mediante Upwork, WhatsApp, Payoneer o facturación local según lo que resulte más ágil para tu empresa.',
+            'Podemos trabajar por Upwork, WhatsApp, Payoneer o con factura local.',
         },
         {
-          title: 'Entrega ordenada y lista para crecer',
+          title: 'Pensado para crecer',
           detail:
-            'Combino desarrollo web, automatizaciones en n8n y bases de datos/BI sobre arquitecturas mantenibles para escalar sin rehacer todo el sistema.',
+            'Dejo todo ordenado, así más adelante se pueden sumar funciones sin empezar de cero.',
         },
       ],
     },
     references: {
-      heading: 'Referencias y respaldos',
-      label: '04 — Cumplimiento, adaptabilidad y respaldo real',
-      ctaText: 'Pedir propuesta y arranque',
+      heading: 'Recomendaciones',
+      label: '04 — Lo que dicen de mi trabajo',
+      ctaText: 'Contame tu proyecto',
     },
     contact: {
       label: '05 — Contacto',
-      heading: 'Empecemos tu proyecto.',
+      heading: 'Hablemos de tu proyecto.',
       subtitle:
-        'Contame qué necesitás resolver, tu plazo objetivo y tu canal preferido de contratación o pago (Upwork, WhatsApp, Payoneer o facturación local).',
+        'Contame qué necesitás, para cuándo lo querés y cómo preferís pagar.',
       billingSummary:
-        'Atención en español e inglés (B2) · Zonas horarias LATAM, Europa y Norteamérica.',
-      sentTitle: 'Consulta registrada',
+        'Atiendo en español e inglés (C1) · Horarios compatibles con Latinoamérica, Europa y Norteamérica.',
+      sentTitle: 'Recibí tu consulta',
       sentBody: (name, projectTypeLabel) =>
-        `Gracias, ${name}. Revisaré tu consulta sobre ${projectTypeLabel.toLowerCase()} y te responderé con los próximos pasos.`,
+        `Gracias, ${name}. Voy a revisar tu consulta sobre ${projectTypeLabel.toLowerCase()} y te respondo con los próximos pasos.`,
       sendAnother: 'Enviar otra consulta',
       nameLabel: 'Nombre o negocio',
       namePlaceholder: 'Ej. Hotel del Valle',
       emailLabel: 'Correo electrónico',
       emailPlaceholder: 'nombre@empresa.com',
-      typeLabel: 'Tipo de solución',
+      typeLabel: 'Qué estás buscando',
       projectTypes: [
-        {
-          value: 'booking-systems',
-          label: 'Sistemas de Reservas y Turnos Directos',
-        },
-        {
-          value: 'ecommerce-catalogs',
-          label: 'E-Commerce y Catálogos de Conversión',
-        },
-        {
-          value: 'workflow-automation',
-          label: 'Automatización de Flujos e Integraciones (n8n)',
-        },
-        {
-          value: 'backend-data-bi',
-          label: 'Backend, Bases de Datos y Dashboards (SQL / Power BI)',
-        },
+        { value: 'booking-systems', label: 'Reservas y turnos online' },
+        { value: 'ecommerce-catalogs', label: 'Tienda online o catálogo' },
+        { value: 'workflow-automation', label: 'Automatización de tareas (n8n)' },
+        { value: 'backend-data-bi', label: 'Bases de datos y paneles (SQL / Power BI)' },
       ],
       notesLabel: 'Qué necesitás resolver',
       notesPlaceholder:
-        'Describí brevemente tu objetivo, herramientas actuales (pagos, mensajería, CRM, planillas) y cuándo querés lanzar...',
-      submitButton: 'Enviar consulta y agendar alcance',
+        'Contame qué querés lograr, qué usás hoy (planillas, WhatsApp, pagos) y para cuándo lo necesitás...',
+      submitButton: 'Enviar consulta',
     },
   },
   en: {
-    pageTitle: 'Tomás Raspo — BI, Automation & Custom Web Systems',
+    pageTitle: 'Tomás Raspo — Web systems, automation and data',
     nav: {
-      projects: 'Solutions',
-      services: 'Services',
+      projects: 'Projects',
+      services: 'What I do',
       contact: 'Contact',
     },
     hero: {
-      eyebrow: 'Web systems · Booking & E-Commerce · Automation & Data',
-      title: 'Digital systems built to get more clients and grow your sales.',
+      eyebrow: 'Web systems · Booking and online stores · Automation and data',
+      title: 'Simple systems that help your business run better.',
       subtitle:
-        'I help businesses capture direct bookings, increase storefront conversion, and automate workflows or reporting with SQL, n8n, and tailored web engineering.',
-      primaryCta: 'Request a fast scope',
-      secondaryCta: 'Explore solutions',
+        'I help you take direct bookings, sell online and stop doing tasks and reports by hand.',
+      primaryCta: 'Tell me your idea',
+      secondaryCta: 'See projects',
       billingNote:
-        'English (B2) & Spanish · Experience across Argentina, Portugal & Italy · Upwork, WhatsApp, Payoneer or local invoicing',
+        'English (C1) and Spanish · Experience in Argentina, Portugal and Italy · Upwork, WhatsApp, Payoneer or local invoice',
     },
     projects: {
-      heading: 'Customizable solutions',
-      label: '01 — Tailored to your workflow',
+      heading: 'Projects I can adapt',
+      label: '01 — Built around how you work',
       previewLabel: 'Preview',
       captureHint: 'Image in public',
-      demoAccess: 'Sample login',
+      demoAccess: 'Demo login',
       userLabel: 'user',
       passLabel: 'password',
-      openDemo: 'View build',
+      openDemo: 'View project',
       sourceCode: 'Source code',
     },
     services: {
-      heading: 'What I build',
-      label: '02 — End-to-end delivery · Clear scope',
-      deliverablePrefix: 'Deliverables:',
-      ctaText: 'Scope this service',
+      heading: 'What I do',
+      label: '02 — From start to finish',
+      deliverablePrefix: 'Includes:',
+      ctaText: 'Ask about this service',
     },
     whyMe: {
       heading: 'Why work with me',
-      label: '03 — International reach · Low friction',
+      label: '03 — How I work',
       items: [
         {
-          title: 'Commercial clarity & functional analysis',
+          title: 'I understand your business first',
           detail:
-            'Every build starts with business rules, conversion or booking friction, and operational KPIs so your team gets a tool that pays off quickly.',
+            'Before writing code, I listen: how you sell, how your customers book and which numbers you need to see.',
         },
         {
-          title: 'Experience in Argentina, Portugal & Italy',
+          title: 'Experience in Argentina, Portugal and Italy',
           detail:
-            'Proven cross-cultural and remote collaboration across time zones in fluent English (B2) and native Spanish.',
+            'I have worked with international and remote teams, in English (C1) and Spanish.',
         },
         {
-          title: 'Flexible international & local billing',
+          title: 'Pay the way that suits you',
           detail:
-            'Seamless contracting and payments via Upwork, WhatsApp, Payoneer, or local invoicing—removing procurement friction for global and regional clients.',
+            'We can work through Upwork, WhatsApp, Payoneer or a local invoice.',
         },
         {
-          title: 'Clean architecture ready to expand',
+          title: 'Ready to grow',
           detail:
-            'Practical web apps, n8n workflow automation, and SQL/Power BI reporting built on maintainable foundations without costly rewrites.',
+            'I keep everything organized, so you can add features later without starting over.',
         },
       ],
     },
     references: {
-      heading: 'References & endorsements',
-      label: '04 — Reliable delivery & international track record',
-      ctaText: 'Request a fast scope',
+      heading: 'Recommendations',
+      label: '04 — What people say about my work',
+      ctaText: 'Tell me about your project',
     },
     contact: {
       label: '05 — Contact',
-      heading: 'Start your project.',
+      heading: 'Let’s talk about your project.',
       subtitle:
-        'Share what you need to solve, your target timeline, and your preferred contracting or billing channel (Upwork, WhatsApp, Payoneer, or local invoicing).',
+        'Tell me what you need, when you need it and how you prefer to pay.',
       billingSummary:
-        'Working in English (B2) & Spanish · Flexible overlap across Americas and European time zones.',
-      sentTitle: 'Inquiry received',
+        'I work in English (C1) and Spanish · Hours that overlap with the Americas and Europe.',
+      sentTitle: 'Got your message',
       sentBody: (name, projectTypeLabel) =>
-        `Thanks, ${name}. I will review your brief on ${projectTypeLabel.toLowerCase()} and follow up with clear next steps.`,
-      sendAnother: 'Send another inquiry',
+        `Thanks, ${name}. I will review your message about ${projectTypeLabel.toLowerCase()} and reply with the next steps.`,
+      sendAnother: 'Send another message',
       nameLabel: 'Name or business',
       namePlaceholder: 'e.g. Valley Boutique Hotel',
       emailLabel: 'Email address',
       emailPlaceholder: 'you@company.com',
-      typeLabel: 'Solution type',
+      typeLabel: 'What are you looking for?',
       projectTypes: [
-        {
-          value: 'booking-systems',
-          label: 'Direct Booking & Appointment Systems',
-        },
-        {
-          value: 'ecommerce-catalogs',
-          label: 'Conversion-Ready E-Commerce & Smart Catalogs',
-        },
-        {
-          value: 'workflow-automation',
-          label: 'Workflow Automation & API Integrations (n8n)',
-        },
-        {
-          value: 'backend-data-bi',
-          label: 'Backend, Databases & Operational Dashboards (SQL / Power BI)',
-        },
+        { value: 'booking-systems', label: 'Online bookings and appointments' },
+        { value: 'ecommerce-catalogs', label: 'Online store or catalog' },
+        { value: 'workflow-automation', label: 'Task automation (n8n)' },
+        { value: 'backend-data-bi', label: 'Databases and dashboards (SQL / Power BI)' },
       ],
       notesLabel: 'What do you need to solve?',
       notesPlaceholder:
-        'Briefly outline your goal, current tools (payments, messaging, CRM, spreadsheets), and target launch window...',
-      submitButton: 'Send inquiry & book scope call',
+        'Tell me your goal, what you use today (spreadsheets, WhatsApp, payments) and when you need it...',
+      submitButton: 'Send message',
     },
   },
 };
