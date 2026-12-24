@@ -67,7 +67,7 @@ interface Dictionary {
 
 const DICTIONARY: Record<Language, Dictionary> = {
   es: {
-    pageTitle: 'Tomás Raspo — Sistemas web, automatización y datos',
+    pageTitle: 'Tomás Raspo | Sistemas web, automatización y datos',
     nav: {
       projects: 'Proyectos',
       services: 'Qué hago',
@@ -75,7 +75,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
     },
     hero: {
       eyebrow: 'Sistemas web · Reservas y tiendas online · Automatización y datos',
-      title: 'Sistemas simples para que tu negocio funcione mejor.',
+      title: 'Tecnología para vender más y ahorrar tiempo.',
       subtitle:
         'Te ayudo a recibir reservas directas, vender online y dejar de hacer tareas y reportes a mano.',
       primaryCta: 'Contame tu idea',
@@ -84,8 +84,8 @@ const DICTIONARY: Record<Language, Dictionary> = {
         'Español e inglés (C1) · Experiencia en Argentina, Portugal e Italia · Upwork, WhatsApp, Payoneer o factura local',
     },
     projects: {
-      heading: 'Proyectos que puedo adaptar',
-      label: '01 — Para tu forma de trabajar',
+      heading: 'Soluciones para tu negocio',
+      label: '01 · Para tu forma de trabajar',
       previewLabel: 'Vista previa',
       captureHint: 'Imagen en public',
       demoAccess: 'Acceso de prueba',
@@ -96,13 +96,13 @@ const DICTIONARY: Record<Language, Dictionary> = {
     },
     services: {
       heading: 'Qué hago',
-      label: '02 — De principio a fin',
+      label: '02 · De principio a fin',
       deliverablePrefix: 'Incluye:',
       ctaText: 'Consultar por este servicio',
     },
     whyMe: {
       heading: 'Por qué trabajar conmigo',
-      label: '03 — Cómo trabajo',
+      label: '03 · Cómo trabajo',
       items: [
         {
           title: 'Primero entiendo tu negocio',
@@ -128,11 +128,11 @@ const DICTIONARY: Record<Language, Dictionary> = {
     },
     references: {
       heading: 'Recomendaciones',
-      label: '04 — Lo que dicen de mi trabajo',
+      label: '04 · Lo que dicen de mi trabajo',
       ctaText: 'Contame tu proyecto',
     },
     contact: {
-      label: '05 — Contacto',
+      label: '05 · Contacto',
       heading: 'Hablemos de tu proyecto.',
       subtitle:
         'Contame qué necesitás, para cuándo lo querés y cómo preferís pagar.',
@@ -151,7 +151,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
         { value: 'booking-systems', label: 'Reservas y turnos online' },
         { value: 'ecommerce-catalogs', label: 'Tienda online o catálogo' },
         { value: 'workflow-automation', label: 'Automatización de tareas (n8n)' },
-        { value: 'backend-data-bi', label: 'Bases de datos y paneles (SQL / Power BI)' },
+        { value: 'backend-data-bi', label: 'Reportes y paneles de datos (Power BI)' },
       ],
       notesLabel: 'Qué necesitás resolver',
       notesPlaceholder:
@@ -160,7 +160,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
     },
   },
   en: {
-    pageTitle: 'Tomás Raspo — Web systems, automation and data',
+    pageTitle: 'Tomás Raspo | Web systems, automation and data',
     nav: {
       projects: 'Projects',
       services: 'What I do',
@@ -168,7 +168,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
     },
     hero: {
       eyebrow: 'Web systems · Booking and online stores · Automation and data',
-      title: 'Simple systems that help your business run better.',
+      title: 'Technology that helps you sell more and save time.',
       subtitle:
         'I help you take direct bookings, sell online and stop doing tasks and reports by hand.',
       primaryCta: 'Tell me your idea',
@@ -177,8 +177,8 @@ const DICTIONARY: Record<Language, Dictionary> = {
         'English (C1) and Spanish · Experience in Argentina, Portugal and Italy · Upwork, WhatsApp, Payoneer or local invoice',
     },
     projects: {
-      heading: 'Projects I can adapt',
-      label: '01 — Built around how you work',
+      heading: 'Solutions for your business',
+      label: '01 · Built around how you work',
       previewLabel: 'Preview',
       captureHint: 'Image in public',
       demoAccess: 'Demo login',
@@ -189,13 +189,13 @@ const DICTIONARY: Record<Language, Dictionary> = {
     },
     services: {
       heading: 'What I do',
-      label: '02 — From start to finish',
+      label: '02 · From start to finish',
       deliverablePrefix: 'Includes:',
       ctaText: 'Ask about this service',
     },
     whyMe: {
       heading: 'Why work with me',
-      label: '03 — How I work',
+      label: '03 · How I work',
       items: [
         {
           title: 'I understand your business first',
@@ -221,11 +221,11 @@ const DICTIONARY: Record<Language, Dictionary> = {
     },
     references: {
       heading: 'Recommendations',
-      label: '04 — What people say about my work',
+      label: '04 · What people say about my work',
       ctaText: 'Tell me about your project',
     },
     contact: {
-      label: '05 — Contact',
+      label: '05 · Contact',
       heading: 'Let’s talk about your project.',
       subtitle:
         'Tell me what you need, when you need it and how you prefer to pay.',
@@ -244,7 +244,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
         { value: 'booking-systems', label: 'Online bookings and appointments' },
         { value: 'ecommerce-catalogs', label: 'Online store or catalog' },
         { value: 'workflow-automation', label: 'Task automation (n8n)' },
-        { value: 'backend-data-bi', label: 'Databases and dashboards (SQL / Power BI)' },
+        { value: 'backend-data-bi', label: 'Reports and data dashboards (Power BI)' },
       ],
       notesLabel: 'What do you need to solve?',
       notesPlaceholder:
