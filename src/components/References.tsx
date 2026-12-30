@@ -2,6 +2,31 @@ import React from 'react';
 import { REFERENCES } from '../data/portfolioData';
 import { useLanguage } from '../Context/LanguageContext';
 
+type FlagCode = 'br' | 'pt' | 'it';
+
+const FLAG_META: Record<FlagCode, { label: string; labelEn: string }> = {
+  br: { label: 'Brasil', labelEn: 'Brazil' },
+  pt: { label: 'Portugal', labelEn: 'Portugal' },
+  it: { label: 'Italia', labelEn: 'Italy' },
+};
+
+const getFlagCode = (refItem: (typeof REFERENCES)[number]): FlagCode | null => {
+  const author = (refItem.author ?? '').toLowerCase();
+  const text = `${refItem.id ?? ''} ${refItem.regionContext ?? ''} ${refItem.regionContextEn ?? ''} ${refItem.role ?? ''} ${refItem.roleEn ?? ''}`.toLowerCase();
+
+  if (author.includes('mariane') || text.includes('brasil') || text.includes('brazil')) {
+    return 'br';
+  }
+  if (text.includes('italia') || text.includes('italy') || text.includes('pitentino') || text.includes('mantova')) {
+    return 'it';
+  }
+  if (text.includes('portugal') || text.includes('wildsmile') || text.includes('medinfotec')) {
+    return 'pt';
+  }
+
+  return null;
+};
+
 export const References: React.FC = () => {
   const { lang, t } = useLanguage();
   const isEn = lang === 'en';
@@ -22,6 +47,8 @@ export const References: React.FC = () => {
             const regionContext = isEn ? refItem.regionContextEn : refItem.regionContext;
             const badge = isEn ? refItem.credentialBadgeEn : refItem.credentialBadge;
             const quote = isEn ? refItem.quoteEn : refItem.quote;
+            const flagCode = getFlagCode(refItem);
+            const flagMeta = flagCode ? FLAG_META[flagCode] : null;
             const initials = refItem.author
               .split(' ')
               .slice(0, 2)
@@ -32,8 +59,21 @@ export const References: React.FC = () => {
             return (
               <article
                 key={refItem.id}
-                className="flex flex-col justify-between rounded-xl border border-neutral-200 bg-neutral-50/40 p-6"
+                className="relative flex flex-col justify-between rounded-xl border border-neutral-200 bg-neutral-50/40 p-6"
               >
+                {flagCode && flagMeta && (
+                  <div
+                    title={isEn ? flagMeta.labelEn : flagMeta.label}
+                    className="absolute -top-3 -right-3 h-8 w-8 overflow-hidden rounded-full border-2 border-white bg-neutral-100 shadow-sm"
+                  >
+                    <img
+                      src={`https://flagcdn.com/w80/${flagCode}.png`}
+                      alt={isEn ? flagMeta.labelEn : flagMeta.label}
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                )}
+
                 <div>
                   <span className="inline-block rounded-full border border-neutral-200 bg-white px-3 py-1 text-[11px] font-medium text-neutral-700">
                     {badge}
