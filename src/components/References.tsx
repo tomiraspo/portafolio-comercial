@@ -1,5 +1,5 @@
 import React from 'react';
-import { REFERENCES } from '../data/portfolioData';
+import { REFERENCES, type ReferenceDisplayLang } from '../data/portfolioData';
 import { useLanguage } from '../Context/LanguageContext';
 
 type FlagCode = 'br' | 'pt' | 'it';
@@ -10,27 +10,50 @@ const FLAG_META: Record<FlagCode, { label: string }> = {
   it: { label: 'Italia' },
 };
 
+const LOCALIZED_COPY: Record<
+  ReferenceDisplayLang,
+  {
+    badge: string;
+    quote: string;
+    role: string;
+    regionContext: string;
+  }
+> = {
+  pt: {
+    badge: 'Avaliação de colega · BR / PT',
+    quote:
+      'Destaca-se pela pontualidade, organização e compromisso constante em entregar cada etapa no prazo. Um parceiro confiável para colaboração remota.',
+    role: 'Colaboração em equipe · Entrega e execução',
+    regionContext: 'Equipe internacional em Portugal (2024)',
+  },
+  it: {
+    badge: 'Lettera ufficiale · IT',
+    quote:
+      'Attesta una rapida capacità di adattamento in contesti internazionali, comunicazione chiara tra team e senso pratico nell’applicare l’IA e migliorare i flussi.',
+    role: 'Referenza istituzionale · ITES "Alberto Pitentino"',
+    regionContext: 'Mantova, Italia (2025)',
+  },
+  en: {
+    badge: 'Global Leadership · Verified Credentials',
+    quote:
+      'Backs his autonomy to organize priorities, align cross-cultural teams, and drive deliverables to completion without micromanagement.',
+    role: 'Leadership & coordination in international initiatives',
+    regionContext: 'Portugal (2024) · Italy (2025)',
+  },
+};
+
 const getFlagCode = (refItem: (typeof REFERENCES)[number]): FlagCode | null => {
   const author = (refItem.author ?? '').toLowerCase();
-  const text = `${refItem.id ?? ''} ${refItem.regionContext ?? ''} ${refItem.regionContextEn ?? ''} ${refItem.role ?? ''} ${refItem.roleEn ?? ''}`.toLowerCase();
+  const id = (refItem.id ?? '').toLowerCase();
+  const text = `${id} ${refItem.regionContext ?? ''} ${refItem.regionContextEn ?? ''} ${refItem.role ?? ''} ${refItem.roleEn ?? ''}`.toLowerCase();
 
   if (author.includes('mariane') || text.includes('brasil') || text.includes('brazil')) {
     return 'br';
   }
-  if (
-    text.includes('leadership') ||
-    text.includes('portugal') ||
-    text.includes('wildsmile') ||
-    text.includes('medinfotec')
-  ) {
+  if (id.includes('leadership') || id.includes('aiesec') || text.includes('portugal')) {
     return 'pt';
   }
-  if (
-    text.includes('italia') ||
-    text.includes('italy') ||
-    text.includes('pitentino') ||
-    text.includes('mantova')
-  ) {
+  if (text.includes('italia') || text.includes('italy') || text.includes('pitentino') || text.includes('mantova')) {
     return 'it';
   }
 
@@ -54,6 +77,7 @@ export const References: React.FC = () => {
           {REFERENCES.map((refItem) => {
             const flagCode = getFlagCode(refItem);
             const flagMeta = flagCode ? FLAG_META[flagCode] : null;
+            const copy = LOCALIZED_COPY[refItem.displayLang];
             const initials = refItem.author
               .split(' ')
               .slice(0, 2)
@@ -64,7 +88,9 @@ export const References: React.FC = () => {
             return (
               <article
                 key={refItem.id}
-                className="relative flex flex-col justify-between rounded-xl border border-neutral-200 bg-neutral-50/40 p-6"
+                lang={refItem.displayLang}
+                translate="no"
+                className="notranslate relative flex flex-col justify-between rounded-xl border border-neutral-200 bg-neutral-50/40 p-6"
               >
                 {flagCode && flagMeta && (
                   <div
@@ -81,10 +107,10 @@ export const References: React.FC = () => {
 
                 <div>
                   <span className="inline-block rounded-full border border-neutral-200 bg-white px-3 py-1 text-[11px] font-medium text-neutral-700">
-                    {refItem.credentialBadge}
+                    {copy.badge}
                   </span>
                   <blockquote className="mt-4 text-sm font-light leading-relaxed text-neutral-700">
-                    “{refItem.quote}”
+                    “{copy.quote}”
                   </blockquote>
                 </div>
 
@@ -95,7 +121,7 @@ export const References: React.FC = () => {
                   <div>
                     <p className="text-sm font-medium text-neutral-950">{refItem.author}</p>
                     <p className="mt-0.5 text-xs text-neutral-500">
-                      {refItem.role} · {refItem.regionContext}
+                      {copy.role} · {copy.regionContext}
                     </p>
                   </div>
                 </div>
