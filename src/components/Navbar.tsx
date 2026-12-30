@@ -16,7 +16,7 @@ export const Navbar: React.FC = () => {
             alt="TR Digital Studio"
             className="h-7 w-7 rounded-sm object-contain sm:h-8 sm:w-8"
           />
-          <span>Tomás Raspo</span>
+          <span>TR Digital Studio</span>
         </a>
 
         <div className="flex min-w-0 items-center gap-2 sm:gap-7">
