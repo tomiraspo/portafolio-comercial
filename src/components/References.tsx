@@ -4,10 +4,10 @@ import { useLanguage } from '../Context/LanguageContext';
 
 type FlagCode = 'br' | 'pt' | 'it';
 
-const FLAG_META: Record<FlagCode, { label: string; labelEn: string }> = {
-  br: { label: 'Brasil', labelEn: 'Brazil' },
-  pt: { label: 'Portugal', labelEn: 'Portugal' },
-  it: { label: 'Italia', labelEn: 'Italy' },
+const FLAG_META: Record<FlagCode, { label: string }> = {
+  br: { label: 'Brasil' },
+  pt: { label: 'Portugal' },
+  it: { label: 'Italia' },
 };
 
 const getFlagCode = (refItem: (typeof REFERENCES)[number]): FlagCode | null => {
@@ -17,19 +17,28 @@ const getFlagCode = (refItem: (typeof REFERENCES)[number]): FlagCode | null => {
   if (author.includes('mariane') || text.includes('brasil') || text.includes('brazil')) {
     return 'br';
   }
-  if (text.includes('italia') || text.includes('italy') || text.includes('pitentino') || text.includes('mantova')) {
-    return 'it';
-  }
-  if (text.includes('portugal') || text.includes('wildsmile') || text.includes('medinfotec')) {
+  if (
+    text.includes('leadership') ||
+    text.includes('portugal') ||
+    text.includes('wildsmile') ||
+    text.includes('medinfotec')
+  ) {
     return 'pt';
+  }
+  if (
+    text.includes('italia') ||
+    text.includes('italy') ||
+    text.includes('pitentino') ||
+    text.includes('mantova')
+  ) {
+    return 'it';
   }
 
   return null;
 };
 
 export const References: React.FC = () => {
-  const { lang, t } = useLanguage();
-  const isEn = lang === 'en';
+  const { t } = useLanguage();
 
   return (
     <section id="referencias" className="border-t border-neutral-200 py-14 sm:py-24">
@@ -43,10 +52,6 @@ export const References: React.FC = () => {
 
         <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
           {REFERENCES.map((refItem) => {
-            const role = isEn ? refItem.roleEn : refItem.role;
-            const regionContext = isEn ? refItem.regionContextEn : refItem.regionContext;
-            const badge = isEn ? refItem.credentialBadgeEn : refItem.credentialBadge;
-            const quote = isEn ? refItem.quoteEn : refItem.quote;
             const flagCode = getFlagCode(refItem);
             const flagMeta = flagCode ? FLAG_META[flagCode] : null;
             const initials = refItem.author
@@ -63,12 +68,12 @@ export const References: React.FC = () => {
               >
                 {flagCode && flagMeta && (
                   <div
-                    title={isEn ? flagMeta.labelEn : flagMeta.label}
+                    title={flagMeta.label}
                     className="absolute -top-3 -right-3 h-8 w-8 overflow-hidden rounded-full border-2 border-white bg-neutral-100 shadow-sm"
                   >
                     <img
                       src={`https://flagcdn.com/w80/${flagCode}.png`}
-                      alt={isEn ? flagMeta.labelEn : flagMeta.label}
+                      alt={flagMeta.label}
                       className="h-full w-full object-cover"
                     />
                   </div>
@@ -76,10 +81,10 @@ export const References: React.FC = () => {
 
                 <div>
                   <span className="inline-block rounded-full border border-neutral-200 bg-white px-3 py-1 text-[11px] font-medium text-neutral-700">
-                    {badge}
+                    {refItem.credentialBadge}
                   </span>
                   <blockquote className="mt-4 text-sm font-light leading-relaxed text-neutral-700">
-                    “{quote}”
+                    “{refItem.quote}”
                   </blockquote>
                 </div>
 
@@ -90,7 +95,7 @@ export const References: React.FC = () => {
                   <div>
                     <p className="text-sm font-medium text-neutral-950">{refItem.author}</p>
                     <p className="mt-0.5 text-xs text-neutral-500">
-                      {role} · {regionContext}
+                      {refItem.role} · {refItem.regionContext}
                     </p>
                   </div>
                 </div>
