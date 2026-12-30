@@ -67,18 +67,18 @@ interface Dictionary {
 
 const DICTIONARY: Record<Language, Dictionary> = {
   es: {
-    pageTitle: 'Tomás Raspo | Sistemas web, automatización y datos',
+    pageTitle: 'TR Digital Studio | Sistemas web, automatización y datos',
     nav: {
       projects: 'Proyectos',
-      services: 'Qué hago',
+      services: 'Qué hacemos',
       contact: 'Contacto',
     },
     hero: {
       eyebrow: 'Sistemas web · Reservas y tiendas online · Automatización y datos',
       title: 'Tecnología para vender más y ahorrar tiempo.',
       subtitle:
-        'Te ayudo a recibir reservas directas, vender online y dejar de hacer tareas y reportes a mano.',
-      primaryCta: 'Contame tu idea',
+        'Te ayudamos a recibir reservas directas, vender online y dejar de hacer tareas y reportes a mano.',
+      primaryCta: 'Contanos tu idea',
       secondaryCta: 'Ver proyectos',
       billingNote:
         'Español e inglés (C1) · Experiencia en Argentina, Portugal e Italia · Upwork, WhatsApp, Payoneer o factura local',
@@ -95,24 +95,24 @@ const DICTIONARY: Record<Language, Dictionary> = {
       sourceCode: 'Código fuente',
     },
     services: {
-      heading: 'Qué hago',
+      heading: 'Qué hacemos',
       label: '02 · De principio a fin',
       deliverablePrefix: 'Incluye:',
       ctaText: 'Consultar por este servicio',
     },
     whyMe: {
-      heading: 'Por qué trabajar conmigo',
-      label: '03 · Cómo trabajo',
+      heading: 'Por qué trabajar con nosotros',
+      label: '03 · Cómo trabajamos',
       items: [
         {
-          title: 'Primero entiendo tu negocio',
+          title: 'Primero entendemos tu negocio',
           detail:
-            'Antes de programar, te escucho: cómo vendés, cómo reservan tus clientes y qué datos necesitás ver.',
+            'Antes de programar, escuchamos: cómo vendés, cómo reservan tus clientes y qué datos necesitás ver.',
         },
         {
           title: 'Experiencia en Argentina, Portugal e Italia',
           detail:
-            'Trabajé con equipos internacionales y a distancia, en español y en inglés (C1).',
+            'Experiencia con equipos internacionales y a distancia, en español y en inglés (C1).',
         },
         {
           title: 'Pagás como te resulte cómodo',
@@ -122,25 +122,25 @@ const DICTIONARY: Record<Language, Dictionary> = {
         {
           title: 'Pensado para crecer',
           detail:
-            'Dejo todo ordenado, así más adelante se pueden sumar funciones sin empezar de cero.',
+            'Dejamos todo ordenado, así más adelante se pueden sumar funciones sin empezar de cero.',
         },
       ],
     },
     references: {
       heading: 'Recomendaciones',
-      label: '04 · Lo que dicen de mi trabajo',
-      ctaText: 'Contame tu proyecto',
+      label: '04 · Lo que dicen de nuestro trabajo',
+      ctaText: 'Contanos tu proyecto',
     },
     contact: {
       label: '05 · Contacto',
       heading: 'Hablemos de tu proyecto.',
       subtitle:
-        'Contame qué necesitás, para cuándo lo querés y cómo preferís pagar.',
+        'Contanos qué necesitás, para cuándo lo querés y cómo preferís pagar.',
       billingSummary:
-        'Atiendo en español e inglés (C1) · Horarios compatibles con Latinoamérica, Europa y Norteamérica.',
-      sentTitle: 'Recibí tu consulta',
+        'Atendemos en español e inglés (C1) · Horarios compatibles con Latinoamérica, Europa y Norteamérica.',
+      sentTitle: 'Recibimos tu consulta',
       sentBody: (name, projectTypeLabel) =>
-        `Gracias, ${name}. Voy a revisar tu consulta sobre ${projectTypeLabel.toLowerCase()} y te respondo con los próximos pasos.`,
+        `Gracias, ${name}. Vamos a revisar tu consulta sobre ${projectTypeLabel.toLowerCase()} y te respondemos con los próximos pasos.`,
       sendAnother: 'Enviar otra consulta',
       nameLabel: 'Nombre o negocio',
       namePlaceholder: 'Ej. Hotel del Valle',
@@ -155,23 +155,23 @@ const DICTIONARY: Record<Language, Dictionary> = {
       ],
       notesLabel: 'Qué necesitás resolver',
       notesPlaceholder:
-        'Contame qué querés lograr, qué usás hoy (planillas, WhatsApp, pagos) y para cuándo lo necesitás...',
+        'Contanos qué querés lograr, qué usás hoy (planillas, WhatsApp, pagos) y para cuándo lo necesitás...',
       submitButton: 'Enviar consulta',
     },
   },
   en: {
-    pageTitle: 'Tomás Raspo | Web systems, automation and data',
+    pageTitle: 'TR Digital Studio | Web systems, automation and data',
     nav: {
       projects: 'Projects',
-      services: 'What I do',
+      services: 'What we do',
       contact: 'Contact',
     },
     hero: {
       eyebrow: 'Web systems · Booking and online stores · Automation and data',
       title: 'Technology that helps you sell more and save time.',
       subtitle:
-        'I help you take direct bookings, sell online and stop doing tasks and reports by hand.',
-      primaryCta: 'Tell me your idea',
+        'We help you take direct bookings, sell online and stop doing tasks and reports by hand.',
+      primaryCta: 'Tell us your idea',
       secondaryCta: 'See projects',
       billingNote:
         'English (C1) and Spanish · Experience in Argentina, Portugal and Italy · Upwork, WhatsApp, Payoneer or local invoice',
@@ -188,24 +188,24 @@ const DICTIONARY: Record<Language, Dictionary> = {
       sourceCode: 'Source code',
     },
     services: {
-      heading: 'What I do',
+      heading: 'What we do',
       label: '02 · From start to finish',
       deliverablePrefix: 'Includes:',
       ctaText: 'Ask about this service',
     },
     whyMe: {
-      heading: 'Why work with me',
-      label: '03 · How I work',
+      heading: 'Why work with us',
+      label: '03 · How we work',
       items: [
         {
-          title: 'I understand your business first',
+          title: 'We understand your business first',
           detail:
-            'Before writing code, I listen: how you sell, how your customers book and which numbers you need to see.',
+            'Before writing code, we listen: how you sell, how your customers book and which numbers you need to see.',
         },
         {
           title: 'Experience in Argentina, Portugal and Italy',
           detail:
-            'I have worked with international and remote teams, in English (C1) and Spanish.',
+            'Experience working with international and remote teams, in English (C1) and Spanish.',
         },
         {
           title: 'Pay the way that suits you',
@@ -215,25 +215,25 @@ const DICTIONARY: Record<Language, Dictionary> = {
         {
           title: 'Ready to grow',
           detail:
-            'I keep everything organized, so you can add features later without starting over.',
+            'We keep everything organized, so you can add features later without starting over.',
         },
       ],
     },
     references: {
       heading: 'Recommendations',
-      label: '04 · What people say about my work',
-      ctaText: 'Tell me about your project',
+      label: '04 · What people say about our work',
+      ctaText: 'Tell us about your project',
     },
     contact: {
       label: '05 · Contact',
       heading: 'Let’s talk about your project.',
       subtitle:
-        'Tell me what you need, when you need it and how you prefer to pay.',
+        'Tell us what you need, when you need it and how you prefer to pay.',
       billingSummary:
-        'I work in English (C1) and Spanish · Hours that overlap with the Americas and Europe.',
+        'We work in English (C1) and Spanish · Hours that overlap with the Americas and Europe.',
       sentTitle: 'Got your message',
       sentBody: (name, projectTypeLabel) =>
-        `Thanks, ${name}. I will review your message about ${projectTypeLabel.toLowerCase()} and reply with the next steps.`,
+        `Thanks, ${name}. We will review your message about ${projectTypeLabel.toLowerCase()} and reply with the next steps.`,
       sendAnother: 'Send another message',
       nameLabel: 'Name or business',
       namePlaceholder: 'e.g. Valley Boutique Hotel',
@@ -248,7 +248,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
       ],
       notesLabel: 'What do you need to solve?',
       notesPlaceholder:
-        'Tell me your goal, what you use today (spreadsheets, WhatsApp, payments) and when you need it...',
+        'Tell us your goal, what you use today (spreadsheets, WhatsApp, payments) and when you need it...',
       submitButton: 'Send message',
     },
   },
