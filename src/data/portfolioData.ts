@@ -205,9 +205,16 @@ export const SERVICES: ServicePillar[] = [
   },
 ];
 
-export const REFERENCES: ReferenceEndorsement[] = [
+export type ReferenceDisplayLang = 'pt' | 'it' | 'en';
+
+export interface LocalizedReferenceEndorsement extends ReferenceEndorsement {
+  displayLang: ReferenceDisplayLang;
+}
+
+export const REFERENCES: LocalizedReferenceEndorsement[] = [
   {
     id: 'peer-portugal-brazil',
+    displayLang: 'pt',
     author: 'Mariane Cruz · Brasil / Portugal',
     role: 'Colaboración en equipo · Cumplimiento y ejecución',
     roleEn: 'Team collaboration · Reliable delivery & execution',
@@ -222,6 +229,7 @@ export const REFERENCES: ReferenceEndorsement[] = [
   },
   {
     id: 'letter-italy',
+    displayLang: 'it',
     author: 'ITES "Alberto Pitentino" · Mantova, Italia',
     role: 'Carta de referencia institucional (inglés e italiano)',
     roleEn: 'Formal institutional reference letter (English & Italian)',
@@ -236,6 +244,7 @@ export const REFERENCES: ReferenceEndorsement[] = [
   },
   {
     id: 'leadership-aiesec',
+    displayLang: 'en',
     author: 'AIESEC Leadership Development',
     role: 'Coordinación y liderazgo en proyectos internacionales',
     roleEn: 'Leadership & coordination in international initiatives',
