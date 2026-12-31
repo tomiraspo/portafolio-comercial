@@ -148,8 +148,8 @@ const DICTIONARY: Record<Language, Dictionary> = {
       emailPlaceholder: 'nombre@empresa.com',
       typeLabel: 'Categoria de tu negocio',
       projectTypes: [
-        { value: 'hourly-systems', label: 'Clinicas y sistemas por hora (turnos y ausentismo)' },
-        { value: 'nightly-hospitality', label: 'Alojamientos por noche (hoteles, cabanas y reservas)' },
+        { value: 'booking-systems', label: 'Clinicas y sistemas por hora (turnos y ausentismo)' },
+        { value: 'workflow-automation', label: 'Alojamientos por noche (hoteles, cabanas y reservas)' },
       ],
       notesLabel: 'Que necesitas resolver',
       notesPlaceholder:
@@ -239,8 +239,8 @@ const DICTIONARY: Record<Language, Dictionary> = {
       emailPlaceholder: 'you@company.com',
       typeLabel: 'Business category',
       projectTypes: [
-        { value: 'hourly-systems', label: 'Clinics and hourly systems (appointments and no-shows)' },
-        { value: 'nightly-hospitality', label: 'Nightly accommodations (hotels, cabins and bookings)' },
+        { value: 'booking-systems', label: 'Clinics and hourly systems (appointments and no-shows)' },
+        { value: 'workflow-automation', label: 'Nightly accommodations (hotels, cabins and bookings)' },
       ],
       notesLabel: 'What do you need to solve?',
       notesPlaceholder:
