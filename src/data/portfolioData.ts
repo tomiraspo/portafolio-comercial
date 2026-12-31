@@ -109,6 +109,29 @@ export const SERVICES: ServicePillar[] = [
     ],
   },
   {
+    id: 'ecommerce-catalogs',
+    title: 'Seguridad y Privacidad de Datos (Docker)',
+    titleEn: 'Data Security & Privacy (Docker)',
+    tag: 'Respaldo técnico · Entorno confiable',
+    tagEn: 'Technical rigor · Reliable setup',
+    solution:
+      'Aplico buenas prácticas para proteger la privacidad y seguridad de los datos: accesos controlados, variables protegidas, contenedores aislados en Docker y copias de seguridad ordenadas.',
+    solutionEn:
+      'I apply best practices to protect data privacy and security: controlled access, protected credentials, isolated Docker containers, and structured backups.',
+    deliverables: [
+      'Control de accesos por rol',
+      'Protección de claves y variables',
+      'Despliegue ordenado en Docker',
+      'Copias de seguridad y mantenimiento',
+    ],
+    deliverablesEn: [
+      'Role-based access control',
+      'Credential and env protection',
+      'Structured Docker deployment',
+      'Backups and ongoing maintenance',
+    ],
+  },
+  {
     id: 'workflow-automation',
     title: 'Automatización de Procesos e IA (n8n)',
     titleEn: 'Process Automation & AI (n8n)',
@@ -152,29 +175,6 @@ export const SERVICES: ServicePillar[] = [
       'Power BI KPI dashboards',
       'Cost, sales, and no-show metrics',
       'Alerts for predictable decision-making',
-    ],
-  },
-  {
-    id: 'security-governance',
-    title: 'Seguridad y Privacidad de Datos (Docker)',
-    titleEn: 'Data Security & Privacy (Docker)',
-    tag: 'Respaldo técnico · Entorno confiable',
-    tagEn: 'Technical rigor · Reliable setup',
-    solution:
-      'Aplico buenas prácticas para proteger la privacidad y seguridad de los datos: accesos controlados, variables protegidas, contenedores aislados en Docker y copias de seguridad ordenadas.',
-    solutionEn:
-      'I apply best practices to protect data privacy and security: controlled access, protected credentials, isolated Docker containers, and structured backups.',
-    deliverables: [
-      'Control de accesos por rol',
-      'Protección de claves y variables',
-      'Despliegue ordenado en Docker',
-      'Copias de seguridad y mantenimiento',
-    ],
-    deliverablesEn: [
-      'Role-based access control',
-      'Credential and env protection',
-      'Structured Docker deployment',
-      'Backups and ongoing maintenance',
     ],
   },
 ];
