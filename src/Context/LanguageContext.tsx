@@ -67,62 +67,62 @@ interface Dictionary {
 
 const DICTIONARY: Record<Language, Dictionary> = {
   es: {
-    pageTitle: 'TR Digital Studio | Automatización, IA, datos y seguridad operativa',
+    pageTitle: 'TR Digital Studio | Automatizacion, IA, datos y seguridad operativa',
     nav: {
       projects: 'Soluciones',
-      services: 'Qué hacemos',
+      services: 'Que hacemos',
       contact: 'Contacto',
     },
     hero: {
-      eyebrow: 'Automatización e IA · Limpieza de datos · Seguridad · Predictibilidad',
-      title: 'Datos confiables y automatización para reducir costos y decidir con predictibilidad.',
+      eyebrow: 'Automatizacion e IA · Limpieza de datos · Seguridad · Predictibilidad',
+      title: 'Datos confiables y automatizacion para reducir costos y decidir con predictibilidad.',
       subtitle:
-        'Integramos herramientas con procesos reales para impulsar tus ventas, ordenar información y proteger la privacidad y seguridad de tus datos sin depender de tareas manuales.',
+        'Integramos herramientas con procesos reales para impulsar ventas, ordenar informacion y proteger la privacidad y seguridad de tus datos sin tareas manuales.',
       primaryCta: 'Contanos tu proyecto',
       secondaryCta: 'Ver soluciones',
       billingNote:
-        'Idioma español e inglés (C1) · Experiencia en Argentina, Portugal e Italia · Upwork, WhatsApp, Payoneer o factura local',
+        'Espanol e ingles (C1) · Experiencia en Argentina, Portugal e Italia · Upwork, WhatsApp, Payoneer o factura local',
     },
     projects: {
-      heading: 'Dos líneas de solución según tu operación',
+      heading: 'Dos lineas de solucion para tu operacion',
       label: '01 · Sistemas por hora y alojamientos por noche',
       previewLabel: 'Vista previa',
       captureHint: 'Imagen en public',
       demoAccess: 'Acceso de prueba',
       userLabel: 'usuario',
       passLabel: 'clave',
-      openDemo: 'Ver solución',
-      sourceCode: 'Código fuente',
+      openDemo: 'Ver solucion',
+      sourceCode: 'Codigo fuente',
     },
     services: {
-      heading: 'Qué hacemos',
-      label: '02 · Integración, datos y criterio de negocio',
+      heading: 'Que hacemos',
+      label: '02 · Integracion, datos y criterio de negocio',
       deliverablePrefix: 'Incluye:',
       ctaText: 'Consultar por este servicio',
     },
     whyMe: {
-      heading: 'Cómo trabajamos',
-      label: '03 · Criterio de negocio y capacidad analítica',
+      heading: 'Como trabajamos',
+      label: '03 · Criterio de negocio y capacidad analitica',
       items: [
         {
-          title: 'Criterio de negocio y capacidad analítica',
+          title: 'Criterio de negocio y capacidad analitica',
           detail:
-            'Integramos herramientas con procesos reales mediante limpieza de datos, automatización e IA para transformar tu operación en información clara y predictibilidad.',
+            'Integramos herramientas con procesos reales mediante limpieza de datos, automatizacion e IA para dar predictibilidad operativa.',
         },
         {
-          title: 'Protección de privacidad y seguridad de datos',
+          title: 'Proteccion de privacidad y seguridad de datos',
           detail:
-            'Aplicamos buenas prácticas de seguridad, accesos controlados y entornos ordenados para proteger la privacidad e integridad de los datos de tu negocio.',
+            'Aplicamos buenas practicas de seguridad, accesos controlados y entornos ordenados para proteger la privacidad e integridad de tus datos.',
         },
         {
-          title: 'Comunicación, colaboración e idioma (C1)',
+          title: 'Comunicacion, colaboracion e idioma (C1)',
           detail:
-            'Trabajo remoto con equipos de Argentina, Portugal e Italia, enfocado en comunicación clara, colaboración y tareas interactivas que generan valor real.',
+            'Trabajo remoto con equipos de Argentina, Portugal e Italia, con comunicacion clara, colaboracion y tareas interactivas.',
         },
         {
-          title: 'Autonomía y aprendizaje continuo',
+          title: 'Autonomia y aprendizaje continuo',
           detail:
-            'Arquitecturas preparadas para actualizar, escalar y sumar nuevas integraciones sin rehacer lo que ya funciona. Pagás por Upwork, WhatsApp, Payoneer o factura local.',
+            'Sistemas listos para actualizar y escalar sin rehacer todo. Paga por Upwork, WhatsApp, Payoneer o factura local.',
         },
       ],
     },
@@ -135,25 +135,25 @@ const DICTIONARY: Record<Language, Dictionary> = {
       label: '05 · Contacto',
       heading: 'Ordenemos tus datos y procesos.',
       subtitle:
-        'Contanos qué necesitás mejorar en costos, ventas o predictibilidad y definimos el siguiente paso.',
+        'Contanos que necesitas mejorar en costos, ventas o predictibilidad y definimos el siguiente paso.',
       billingSummary:
-        'Comunicación en español e inglés (C1) · Horarios compatibles con Latinoamérica, Europa y Norteamérica.',
+        'Comunicacion en espanol e ingles (C1) · Horarios compatibles con Latinoamerica, Europa y Norteamerica.',
       sentTitle: 'Recibimos tu consulta',
       sentBody: (name, projectTypeLabel) =>
-        `Gracias, ${name}. Vamos a revisar tu consulta sobre ${projectTypeLabel.toLowerCase()} con enfoque analítico y te respondemos con los próximos pasos.`,
+        `Gracias, ${name}. Revisaremos tu consulta sobre ${projectTypeLabel.toLowerCase()} con enfoque analitico y te responderemos con los proximos pasos.`,
       sendAnother: 'Enviar otra consulta',
       nameLabel: 'Nombre o negocio',
-      namePlaceholder: 'Ej. Clínica del Centro o Hotel del Valle',
-      emailLabel: 'Correo electrónico',
+      namePlaceholder: 'Ej. Clinica del Centro o Hotel del Valle',
+      emailLabel: 'Correo electronico',
       emailPlaceholder: 'nombre@empresa.com',
-      typeLabel: 'Categoría de tu negocio',
+      typeLabel: 'Categoria de tu negocio',
       projectTypes: [
-        { value: 'hourly-systems', label: 'Clínicas y sistemas por hora (turnos, citas y ausentismo)' },
-        { value: 'nightly-hospitality', label: 'Alojamientos por noche (hoteles, cabañas y reservas directas)' },
+        { value: 'hourly-systems', label: 'Clinicas y sistemas por hora (turnos y ausentismo)' },
+        { value: 'nightly-hospitality', label: 'Alojamientos por noche (hoteles, cabanas y reservas)' },
       ],
-      notesLabel: 'Qué necesitás resolver',
+      notesLabel: 'Que necesitas resolver',
       notesPlaceholder:
-        'Contanos qué herramientas usás hoy, qué tareas querés automatizar o qué datos necesitás limpiar y analizar...',
+        'Contanos que herramientas usas hoy, que automatizar o que datos limpiar y analizar...',
       submitButton: 'Enviar consulta',
     },
   },
@@ -198,12 +198,12 @@ const DICTIONARY: Record<Language, Dictionary> = {
         {
           title: 'Business judgment and analytical capability',
           detail:
-            'We integrate tools with real processes using data cleaning, automation and AI to turn daily operations into clear, predictable decisions.',
+            'We integrate tools with real processes using data cleaning, automation and AI to turn operations into predictable decisions.',
         },
         {
           title: 'Data privacy and security protection',
           detail:
-            'We apply security best practices, controlled access and structured environments to protect your business data privacy and integrity.',
+            'We apply security best practices, controlled access and structured environments to protect data privacy and integrity.',
         },
         {
           title: 'Communication, collaboration and language (C1)',
@@ -213,7 +213,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
         {
           title: 'Autonomy and continuous learning',
           detail:
-            'Systems built to update, scale and add new integrations without starting over. Pay via Upwork, WhatsApp, Payoneer or local invoice.',
+            'Systems built to update and scale without starting over. Pay via Upwork, WhatsApp, Payoneer or local invoice.',
         },
       ],
     },
@@ -224,7 +224,7 @@ const DICTIONARY: Record<Language, Dictionary> = {
     },
     contact: {
       label: '05 · Contact',
-      heading: 'Let’s bring clarity to your data and processes.',
+      heading: "Let's bring clarity to your data and processes.",
       subtitle:
         'Tell us what you want to improve in costs, sales or predictability and we will outline the next steps.',
       billingSummary:
@@ -239,8 +239,8 @@ const DICTIONARY: Record<Language, Dictionary> = {
       emailPlaceholder: 'you@company.com',
       typeLabel: 'Business category',
       projectTypes: [
-        { value: 'hourly-systems', label: 'Clinics and hourly systems (appointments, scheduling & no-shows)' },
-        { value: 'nightly-hospitality', label: 'Nightly accommodations (hotels, cabins & direct bookings)' },
+        { value: 'hourly-systems', label: 'Clinics and hourly systems (appointments and no-shows)' },
+        { value: 'nightly-hospitality', label: 'Nightly accommodations (hotels, cabins and bookings)' },
       ],
       notesLabel: 'What do you need to solve?',
       notesPlaceholder:
